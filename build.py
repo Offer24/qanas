@@ -61,6 +61,7 @@ def head(title, desc, url, img=None, extra=""):
 FOOT = f"""
 <footer class="site-footer">
   <p>{SITE} — رصد يومي للجديد والمميز، بالتواريخ والمصادر. كل الأسعار والمواعيد منقولة عن مصادرها وتتغير دون إشعار.</p>
+  <p>الصور على هذا الموقع توضيحية مولدة بالذكاء الاصطناعي، وليست لقطات أو صورا حقيقية للمنتجات أو الأحداث.</p>
   <p><a href="{BASE}/feed.xml">RSS</a> · <a href="{BASE}/sitemap.xml">خريطة الموقع</a></p>
 </footer>
 </body>
@@ -125,6 +126,7 @@ def build_article(it, related):
 <h1>{esc(it['title'])}</h1>
 <div class="article-meta"><span class="badge">{FIELDS[it['field']]}</span><span class="sub">{esc(it['sub'])}</span><span>{esc(it['kind'])}: <time datetime="{it['date']}">{ardate(it['date'])}</time></span></div>
 <img class="hero" src="../{it['img']}" alt="{esc(it['title'])}">
+<p class="imgnote">صورة توضيحية مولدة بالذكاء الاصطناعي وليست لقطة حقيقية</p>
 <div class="content">
 {paras}
 </div>

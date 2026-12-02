@@ -55,3 +55,4 @@ main{max-width:1180px;margin:0 auto;padding:20px}
 .site-footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 20px;text-align:center;color:var(--muted);font-size:.85rem}
 .site-footer a{color:var(--accent)}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.article h1{font-size:1.3rem}}
+.imgnote{text-align:center;color:var(--muted);font-size:.75rem;margin:-14px 0 16px}
