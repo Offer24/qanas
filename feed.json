@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02 10:49 القاهرة",
+ "generated": "2026-12-03 08:47 القاهرة",
  "items": [
   {
    "id": "hexby",
@@ -19,7 +19,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "obvious",
@@ -39,7 +39,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "dow4",
@@ -59,7 +59,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "park",
@@ -71,7 +71,7 @@
    "url": "https://store.steampowered.com/app/4544310/",
    "btn": "صفحة التوسعة على Steam",
    "kind": "متجر رسمي",
-   "price": "السعر غير معلن على Steam وقت الفحص · الإصدار 2 ديسمبر 2026",
+   "price": "19.99$ على Steam وقت الفحص · صدرت 2 ديسمبر 2026",
    "free": false,
    "verdict": "التوسعة تحتاج Cities: Skylines II الأساسية.",
    "date": "2 ديسمبر 2026",
@@ -79,7 +79,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "rayman",
@@ -99,7 +99,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "aroti",
@@ -119,7 +119,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "drtulu",
@@ -139,7 +139,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "prism",
@@ -159,7 +159,7 @@
    "srcn": "prismlauncher.org",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "docker",
@@ -179,7 +179,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "air",
@@ -199,7 +199,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "glasses",
@@ -219,7 +219,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "taeyeon",
@@ -239,7 +239,7 @@
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "Linkfire (رابط الفنانة)",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "msfood",
@@ -259,7 +259,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "bacf",
@@ -279,7 +279,7 @@
    "srcn": "Azurity عبر GlobeNewswire",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
   },
   {
    "id": "xpeng",
@@ -299,7 +299,87 @@
    "srcn": "eg.instadriv.com",
    "imgc": "cdn.instadriv.com",
    "code": "200",
-   "checked": "2026-12-02 10:49 القاهرة"
+   "checked": "2026-12-03 08:47 القاهرة"
+  },
+  {
+   "id": "chatgptforce",
+   "n": "ChatGPTforce (Salesforce وOpenAI)",
+   "cat": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "شراكة وأدوات أعمال",
+   "blurb": "أعلنت Salesforce وOpenAI شراكة موسعة تُدخل Salesforce داخل ChatGPT: تحديث السجلات بالصوت وتفويض مهام عبر ChatGPT وSlack بصلاحيات Salesforce القائمة.",
+   "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/",
+   "btn": "البيان الرسمي من Salesforce",
+   "kind": "بيان الشركة",
+   "price": "غير مذكور في البيان",
+   "free": false,
+   "verdict": "موجهة لفرق المبيعات والتسويق في الشركات، وليست لأفراد.",
+   "date": "3 ديسمبر 2026",
+   "src": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/",
+   "srcn": "salesforce.com",
+   "imgc": "Salesforce",
+   "code": "200",
+   "checked": "2026-12-03 08:47 القاهرة"
+  },
+  {
+   "id": "ha202612",
+   "n": "Home Assistant 2026.12",
+   "cat": "software",
+   "catn": "برامج",
+   "sub": "أتمتة المنزل · مفتوح المصدر",
+   "blurb": "إصدار ديسمبر: تغيير اسم Home Assistant Cloud إلى Home Assistant Link، نافذة تحكم جديدة للستائر، لوحة طاقة أذكى، ومشغل كاميرا موحد.",
+   "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+   "btn": "صفحة الإصدار الرسمية",
+   "kind": "صفحة الجهة الرسمية",
+   "price": "غير مذكور في الصفحة",
+   "free": false,
+   "verdict": "اقرأ Backward-incompatible changes قبل التحديث.",
+   "date": "2 ديسمبر 2026",
+   "src": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
+   "srcn": "home-assistant.io",
+   "imgc": "home-assistant.io",
+   "code": "200",
+   "checked": "2026-12-03 08:47 القاهرة"
+  },
+  {
+   "id": "opera143",
+   "n": "Opera 143 Developer",
+   "cat": "software",
+   "catn": "برامج",
+   "sub": "متصفح · قناة المطورين",
+   "blurb": "نسخة المطورين الجديدة تفعّل Google AI Mode في مربع بحث الصفحة الرئيسية مع خيار تقسيم الشاشة.",
+   "url": "https://blogs.opera.com/desktop/2026/12/opera-143-developer/",
+   "btn": "صفحة الإصدار الرسمية",
+   "kind": "صفحة الجهة الرسمية",
+   "price": "غير مذكور في الصفحة",
+   "free": false,
+   "verdict": "نسخة مطورين غير مستقرة، لا تستخدمها كمتصفحك الأساسي.",
+   "date": "2 ديسمبر 2026",
+   "src": "https://blogs.opera.com/desktop/2026/12/opera-143-developer/",
+   "srcn": "blogs.opera.com",
+   "imgc": "Opera",
+   "code": "200",
+   "checked": "2026-12-03 08:47 القاهرة"
+  },
+  {
+   "id": "ozempicpill",
+   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
+   "cat": "medical",
+   "catn": "طب واكتشافات",
+   "sub": "سكري النوع الثاني · أمريكا",
+   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
+   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now.html",
+   "btn": "البيان الصحفي لـ Novo Nordisk",
+   "kind": "بيان الشركة",
+   "price": "—",
+   "free": false,
+   "verdict": "موافقة أمريكية وإطلاق متوقع يناير 2027. الأرقام من الشركة. معلومة عامة وليست نصيحة طبية.",
+   "date": "2 ديسمبر 2026",
+   "src": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now.html",
+   "srcn": "Novo Nordisk عبر GlobeNewswire",
+   "imgc": "Novo Nordisk",
+   "code": "200",
+   "checked": "2026-12-03 08:47 القاهرة"
   }
  ]
 }
