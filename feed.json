@@ -2,13 +2,13 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-04 08:52 القاهرة",
- "generated_iso": "2026-12-04T08:52:50.353698",
+ "generated": "2026-12-04 09:04 القاهرة",
+ "generated_iso": "2026-12-04T09:04:13.315515",
  "counts": {
-  "items": 27,
-  "sections_with_items": 14,
-  "verified": 27,
-  "total_in_archive": 27
+  "items": 25,
+  "sections_with_items": 13,
+  "verified": 25,
+  "total_in_archive": 25
  },
  "sections": [
   {
@@ -49,12 +49,12 @@
   {
    "slug": "medical",
    "name": "اكتشافات طبية",
-   "count": 3
+   "count": 2
   },
   {
    "slug": "cars",
    "name": "سيارات",
-   "count": 1
+   "count": 0
   },
   {
    "slug": "deals",
@@ -127,7 +127,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -149,7 +149,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -171,7 +171,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -193,7 +193,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +215,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -233,11 +233,11 @@
    "free": false,
    "date": "30 نوفمبر 2026",
    "iso": "2026-11-30",
-   "src": "https://www.globenewswire.com/",
+   "src": "https://www.globenewswire.com/news-release/2026/11/30/3412095/0/en/aroti-r1-brings-ai-ar-to-everyday-eyewear-at-219-with-prescription-lenses-from-59.html",
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -259,7 +259,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -281,7 +281,7 @@
    "srcn": "prismlauncher.org",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -303,7 +303,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -325,7 +325,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -347,7 +347,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -367,9 +367,9 @@
    "iso": "2026-11-30",
    "src": "https://taeyeon.girls-generation.jp/news/unspecial-release/",
    "srcn": "taeyeon.girls-generation.jp",
-   "imgc": "Linkfire (رابط الفنانة)",
+   "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -391,51 +391,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "bacf",
-   "n": "BACFENSSI (دوكسيسيكلين): موافقة FDA",
-   "cat": "medical",
-   "sec": "medical",
-   "catn": "اكتشافات طبية",
-   "sub": "موافقة دواء أمريكية",
-   "blurb": "وافقت FDA على Bacfenssi لتقليل التهابات موقع الجراحة بعد جراحة القولون والمستقيم (شق أطول من 20 سم) للبالغين والأطفال من 45 كجم فأكثر. يوضع مرة واحدة أثناء العملية.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413353/0/en/azurity-pharmaceuticals-announces-fda-approval-for-bacfenssi-doxycycline-hyclate-to-reduce-surgical-site-infections-after-colorectal-surgery.html",
-   "btn": "البيان الصحفي للشركة",
-   "kind": "بيان الشركة",
-   "price": "لا سعر معلن",
-   "free": false,
-   "date": "1 ديسمبر 2026",
-   "iso": "2026-12-01",
-   "src": "https://www.globenewswire.com/",
-   "srcn": "Azurity عبر GlobeNewswire",
-   "imgc": "لا صورة",
-   "code": "200",
-   "checked": "2026-12-04 08:47 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "xpeng",
-   "n": "XPENG L03 REEV في مصر",
-   "cat": "cars",
-   "sec": "cars",
-   "catn": "سيارات",
-   "sub": "كهربائية بمدى ممتد",
-   "blurb": "أطلقتها راية أوتو بسعر 1.75 مليون جنيه: 239 حصانا ومدى كهربائي 215 كم وإجمالي 1017 كم وفق WLTP.",
-   "url": "https://www.rayaauto.com/",
-   "btn": "موقع الموزع الرسمي راية أوتو",
-   "kind": "موزع رسمي",
-   "price": "1.75 مليون جنيه (حسب المصدر)",
-   "free": false,
-   "date": "30 نوفمبر 2026",
-   "iso": "2026-11-30",
-   "src": "https://eg.instadriv.com/ar/news/",
-   "srcn": "eg.instadriv.com",
-   "imgc": "cdn.instadriv.com",
-   "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -457,7 +413,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +435,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -501,7 +457,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -512,18 +468,18 @@
    "catn": "اكتشافات طبية",
    "sub": "سكري النوع الثاني · أمريكا",
    "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
-   "url": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now.html",
+   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
    "btn": "البيان الصحفي لـ Novo Nordisk",
    "kind": "بيان الشركة",
    "price": "لا سعر معلن",
    "free": false,
    "date": "2 ديسمبر 2026",
    "iso": "2026-12-02",
-   "src": "https://www.globenewswire.com/news-release/2026/12/02/3414405/0/en/novo-s-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now.html",
-   "srcn": "Novo Nordisk عبر GlobeNewswire",
+   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "srcn": "Novo Nordisk عبر PR Newswire",
    "imgc": "Novo Nordisk",
    "code": "200",
-   "checked": "2026-12-04 08:47 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -545,7 +501,7 @@
    "srcn": "aljadeed.tv",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 08:47 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -567,7 +523,7 @@
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -589,7 +545,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -611,7 +567,7 @@
    "srcn": "capcut.com",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -633,7 +589,7 @@
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "دار الشروق",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -655,7 +611,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -677,7 +633,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   },
   {
@@ -699,7 +655,7 @@
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 08:52 القاهرة",
+   "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1
   }
  ]
