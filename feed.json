@@ -2,8 +2,8 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-04 09:04 القاهرة",
- "generated_iso": "2026-12-04T09:04:13.315515",
+ "generated": "2026-12-04 09:12 القاهرة",
+ "generated_iso": "2026-12-04T09:12:44.798344",
  "counts": {
   "items": 25,
   "sections_with_items": 13,
@@ -127,7 +127,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -149,7 +149,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -171,7 +171,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -193,7 +193,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +215,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -237,7 +237,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -259,7 +259,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -279,9 +279,9 @@
    "iso": "2026-12-01",
    "src": "https://prismlauncher.org/news/release-12.0.0/",
    "srcn": "prismlauncher.org",
-   "imgc": "لا صورة",
+   "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -303,7 +303,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -325,7 +325,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -347,7 +347,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -369,7 +369,7 @@
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -391,7 +391,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -413,7 +413,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -435,7 +435,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -457,7 +457,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -499,9 +499,9 @@
    "iso": "2026-12-02",
    "src": "https://www.aljadeed.tv/entertainment/%D9%81%D9%86/597874/%D9%86%D8%A7%D8%B5%D9%8A%D9%81-%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%87%D9%88%D8%AF%D9%8A-%D8%B9%D9%8A%D9%88%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9/ar",
    "srcn": "aljadeed.tv",
-   "imgc": "لا صورة",
+   "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -521,9 +521,9 @@
    "iso": "2026-12-03",
    "src": "https://www.spa.gov.sa/ar/2742235",
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
-   "imgc": "لا صورة",
+   "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -545,7 +545,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -556,18 +556,18 @@
    "catn": "أفكار ريلز بلا وجه",
    "sub": "فكرة تنفيذ · فيديو قصير",
    "blurb": "فكرة قابلة للتنفيذ: خمس لقطات قريبة ليدين تفتحان المنتج وتستخدمانه، مع تعليق صوتي يشرح المشكلة قبل الحل. بلا وجه وبلا موقع تصوير، والتنفيذ على CapCut بلقطات من هاتفك.",
-   "url": "https://www.capcut.com/",
-   "btn": "أداة التنفيذ: CapCut",
+   "url": "https://www.capcut.com/features",
+   "btn": "صفحة ميزات CapCut الرسمية",
    "kind": "أداة رسمية",
    "price": "راجع الأسعار في صفحة الأداة",
    "free": true,
    "date": "4 ديسمبر 2026",
    "iso": "2026-12-04",
-   "src": "https://www.capcut.com/",
-   "srcn": "capcut.com",
+   "src": "https://www.capcut.com/features",
+   "srcn": "capcut.com/features",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -589,7 +589,7 @@
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "دار الشروق",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -611,7 +611,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -633,7 +633,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   },
   {
@@ -655,7 +655,7 @@
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1
   }
  ]

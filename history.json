@@ -26,7 +26,7 @@
    "imgc": "hexby.ai",
    "img": "img/hexby.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -57,7 +57,7 @@
    "imgc": "obvious.ai",
    "img": "img/obvious.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -88,7 +88,7 @@
    "imgc": "walk-through.games",
    "img": "img/dow4.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -119,7 +119,7 @@
    "imgc": "walk-through.games",
    "img": "img/cities.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-04"
@@ -150,7 +150,7 @@
    "imgc": "walk-through.games",
    "img": "img/rayman.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -181,7 +181,7 @@
    "imgc": "globenewswire",
    "img": "img/aroti.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-04"
@@ -212,7 +212,7 @@
    "imgc": "allenai.org",
    "img": "img/allenai.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -240,10 +240,10 @@
    "iso": "2026-12-01",
    "src": "https://prismlauncher.org/news/release-12.0.0/",
    "srcn": "prismlauncher.org",
-   "imgc": "لا صورة",
-   "img": "",
+   "imgc": "قناص الجديد (صورة رمزية)",
+   "img": "img/tile_software.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -274,7 +274,7 @@
    "imgc": "docker.com",
    "img": "img/docker.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -305,7 +305,7 @@
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -336,7 +336,7 @@
    "imgc": "Google Play",
    "img": "img/glasses.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -367,7 +367,7 @@
    "imgc": "قناص الجديد (صورة رمزية)",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-04"
@@ -398,7 +398,7 @@
    "imgc": "الفطيم",
    "img": "img/msfood.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-04"
@@ -429,7 +429,7 @@
    "imgc": "Salesforce",
    "img": "img/sf.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -460,7 +460,7 @@
    "imgc": "home-assistant.io",
    "img": "img/ha.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-04"
@@ -491,7 +491,7 @@
    "imgc": "Opera",
    "img": "img/opera.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-04"
@@ -550,10 +550,10 @@
    "iso": "2026-12-02",
    "src": "https://www.aljadeed.tv/entertainment/%D9%81%D9%86/597874/%D9%86%D8%A7%D8%B5%D9%8A%D9%81-%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%87%D9%88%D8%AF%D9%8A-%D8%B9%D9%8A%D9%88%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9/ar",
    "srcn": "aljadeed.tv",
-   "imgc": "لا صورة",
-   "img": "",
+   "imgc": "قناص الجديد (صورة رمزية)",
+   "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-04"
@@ -581,10 +581,10 @@
    "iso": "2026-12-03",
    "src": "https://www.spa.gov.sa/ar/2742235",
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
-   "imgc": "لا صورة",
-   "img": "",
+   "imgc": "قناص الجديد (صورة رمزية)",
+   "img": "img/tile_coin.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -613,9 +613,9 @@
    "src": "https://press.on-running.com/on-opens-first-store-in-jeddah-at-westfield",
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
-   "img": "",
+   "img": "img/onjeddah.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-04"
@@ -628,8 +628,8 @@
    "catn": "أفكار ريلز بلا وجه",
    "sub": "فكرة تنفيذ · فيديو قصير",
    "blurb": "فكرة قابلة للتنفيذ: خمس لقطات قريبة ليدين تفتحان المنتج وتستخدمانه، مع تعليق صوتي يشرح المشكلة قبل الحل. بلا وجه وبلا موقع تصوير، والتنفيذ على CapCut بلقطات من هاتفك.",
-   "url": "https://www.capcut.com/",
-   "btn": "أداة التنفيذ: CapCut",
+   "url": "https://www.capcut.com/features",
+   "btn": "صفحة ميزات CapCut الرسمية",
    "kind": "أداة رسمية",
    "price": "راجع الأسعار في صفحة الأداة",
    "free": true,
@@ -641,12 +641,12 @@
    "verdict": "فكرة تحريرية من قناص الجديد، والرابط لأداة التنفيذ الرسمية فقط. لا نضمن انتشارا، والنتيجة تعتمد على التصوير والسرد.",
    "date": "4 ديسمبر 2026",
    "iso": "2026-12-04",
-   "src": "https://www.capcut.com/",
-   "srcn": "capcut.com",
+   "src": "https://www.capcut.com/features",
+   "srcn": "capcut.com/features",
    "imgc": "لا صورة",
    "img": "img/tile_ideas.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
@@ -675,9 +675,9 @@
    "src": "https://www.shorouknews.com/news/view.aspx?cdate=19112026&id=052e0c6c-7b49-4251-8311-d3ce8116d4f3",
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "دار الشروق",
-   "img": "",
+   "img": "img/tile_book.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-04"
@@ -708,7 +708,7 @@
    "imgc": "Google",
    "img": "img/pillowfort.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -739,7 +739,7 @@
    "imgc": "Google Research",
    "img": "img/medgemma2.jpg",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04"
@@ -770,12 +770,12 @@
    "imgc": "لا صورة",
    "img": "img/tile_medical.png",
    "code": "200",
-   "checked": "2026-12-04 09:04 القاهرة",
+   "checked": "2026-12-04 09:12 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04"
   }
  },
- "updated": "2026-12-04 09:04 القاهرة",
+ "updated": "2026-12-04 09:12 القاهرة",
  "updated_iso": "2026-12-04"
 }
