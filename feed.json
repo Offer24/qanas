@@ -2,19 +2,19 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-04 09:21 القاهرة",
- "generated_iso": "2026-12-04T09:21:43.191912",
+ "generated": "2026-12-05 09:26 القاهرة",
+ "generated_iso": "2026-12-05T09:26:53.533979",
  "counts": {
-  "items": 25,
+  "items": 26,
   "sections_with_items": 13,
-  "verified": 25,
-  "total_in_archive": 25
+  "verified": 26,
+  "total_in_archive": 26
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "software",
@@ -127,7 +127,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -149,7 +149,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -171,7 +171,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -193,7 +193,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +215,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -237,7 +237,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -259,7 +259,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -281,7 +281,7 @@
    "srcn": "prismlauncher.org",
    "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -303,7 +303,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -325,7 +325,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -347,7 +347,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -369,7 +369,7 @@
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -391,7 +391,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -413,7 +413,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -435,7 +435,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -457,7 +457,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -501,7 +501,7 @@
    "srcn": "aljadeed.tv",
    "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -523,7 +523,7 @@
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
    "imgc": "قناص الجديد (صورة رمزية)",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -545,7 +545,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -567,7 +567,7 @@
    "srcn": "capcut.com/features",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -587,9 +587,9 @@
    "iso": "2026-11-19",
    "src": "https://www.shorouknews.com/news/view.aspx?cdate=19112026&id=052e0c6c-7b49-4251-8311-d3ce8116d4f3",
    "srcn": "shorouknews.com (بوابة الشروق)",
-   "imgc": "دار الشروق",
+   "imgc": "مكتبات الشروق",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -611,7 +611,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -633,7 +633,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   },
   {
@@ -655,7 +655,29 @@
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "لا صورة",
    "code": "200",
-   "checked": "2026-12-04 09:21 القاهرة",
+   "checked": "2026-12-05 09:26 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "qwen4",
+   "n": "Qwen4-35B-A3B",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "نموذج مفتوح متعدد الوسائط",
+   "blurb": "أتاح فريق Qwen في Alibaba نموذج Qwen4-35B-A3B بأوزان مفتوحة: نموذج متعدد الوسائط يقبل نصا وصورا وفيديو، بنحو 35 مليار معامل رئيسي منها نحو 3.8 مليار نشطة لكل رمز، ونافذة سياق بطول مليون رمز، وبترخيص Apache-2.0 حسب مدونة Hugging Face.",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "btn": "صفحة النموذج الرسمية على Hugging Face",
+   "kind": "صفحة الجهة الرسمية",
+   "price": "مفتوح (Apache-2.0 حسب المصدر)",
+   "free": true,
+   "date": "4 ديسمبر 2026",
+   "iso": "2026-12-04",
+   "src": "https://huggingface.co/blog/qwen4",
+   "srcn": "huggingface.co (مدونة Hugging Face)",
+   "imgc": "Hugging Face",
+   "code": "200",
+   "checked": "2026-12-05 09:26 القاهرة",
    "ok": 1
   }
  ]
