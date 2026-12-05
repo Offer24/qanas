@@ -2,13 +2,13 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-05 09:26 القاهرة",
- "generated_iso": "2026-12-05T09:26:53.533979",
+ "generated": "2026-12-05 12:06 القاهرة",
+ "generated_iso": "2026-12-05T12:06:52.564088",
  "counts": {
-  "items": 26,
-  "sections_with_items": 13,
-  "verified": 26,
-  "total_in_archive": 26
+  "items": 27,
+  "visible_sections": 17,
+  "verified": 27,
+  "total_in_archive": 27
  },
  "sections": [
   {
@@ -54,12 +54,7 @@
   {
    "slug": "cars",
    "name": "سيارات",
-   "count": 0
-  },
-  {
-   "slug": "deals",
-   "name": "كوبونات وعروض",
-   "count": 0
+   "count": 1
   },
   {
    "slug": "shops",
@@ -70,11 +65,6 @@
    "slug": "places",
    "name": "أماكن وافتتاحات",
    "count": 1
-  },
-  {
-   "slug": "reels",
-   "name": "ترندات ريلز",
-   "count": 0
   },
   {
    "slug": "ideas",
@@ -127,7 +117,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -149,7 +139,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -171,7 +161,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -193,7 +183,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +205,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -237,7 +227,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -259,7 +249,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -279,9 +269,9 @@
    "iso": "2026-12-01",
    "src": "https://prismlauncher.org/news/release-12.0.0/",
    "srcn": "prismlauncher.org",
-   "imgc": "قناص الجديد (صورة رمزية)",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -303,7 +293,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -325,7 +315,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -347,7 +337,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -367,9 +357,9 @@
    "iso": "2026-11-30",
    "src": "https://taeyeon.girls-generation.jp/news/unspecial-release/",
    "srcn": "taeyeon.girls-generation.jp",
-   "imgc": "قناص الجديد (صورة رمزية)",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -391,7 +381,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -413,7 +403,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -435,7 +425,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -457,7 +447,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -499,9 +489,9 @@
    "iso": "2026-12-02",
    "src": "https://www.aljadeed.tv/entertainment/%D9%81%D9%86/597874/%D9%86%D8%A7%D8%B5%D9%8A%D9%81-%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%87%D9%88%D8%AF%D9%8A-%D8%B9%D9%8A%D9%88%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9/ar",
    "srcn": "aljadeed.tv",
-   "imgc": "قناص الجديد (صورة رمزية)",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -521,9 +511,9 @@
    "iso": "2026-12-03",
    "src": "https://www.spa.gov.sa/ar/2742235",
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
-   "imgc": "قناص الجديد (صورة رمزية)",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -545,7 +535,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -565,9 +555,9 @@
    "iso": "2026-12-04",
    "src": "https://www.capcut.com/features",
    "srcn": "capcut.com/features",
-   "imgc": "لا صورة",
+   "imgc": "CapCut",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -589,7 +579,7 @@
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "مكتبات الشروق",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -611,7 +601,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -633,7 +623,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -653,9 +643,9 @@
    "iso": "2026-12-04",
    "src": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
-   "imgc": "لا صورة",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   },
   {
@@ -677,7 +667,29 @@
    "srcn": "huggingface.co (مدونة Hugging Face)",
    "imgc": "Hugging Face",
    "code": "200",
-   "checked": "2026-12-05 09:26 القاهرة",
+   "checked": "2026-12-05 12:06 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "eletrex",
+   "n": "Lotus Eletre X في الإمارات",
+   "cat": "cars",
+   "sec": "cars",
+   "catn": "سيارات",
+   "sub": "هايبرد SUV أداء، عبر AGMC",
+   "blurb": "أعلنت Lotus Technology في 2 ديسمبر 2026 إطلاق Eletre X في الإمارات عبر الموزع الرسمي AGMC: سيارة SUV هايبرد بقوة 952 حصانا (PS) وتسارع من 0 إلى 100 كم/س في 3.3 ثانية حسب بيان الشركة.",
+   "url": "https://www.lotuscars.com/en/eletre-x",
+   "btn": "صفحة الطراز على موقع Lotus الرسمي",
+   "kind": "صفحة الشركة الرسمية (عالمية)",
+   "price": "السعر غير مذكور في بيان الشركة",
+   "free": false,
+   "date": "2 ديسمبر 2026",
+   "iso": "2026-12-02",
+   "src": "https://www.globenewswire.com/news-release/2026/12/02/3413803/0/en/the-lotus-eletre-x-arrives-in-the-uae.html",
+   "srcn": "Lotus Technology عبر GlobeNewswire",
+   "imgc": "Lotus Cars",
+   "code": "200",
+   "checked": "2026-12-05 12:06 القاهرة",
    "ok": 1
   }
  ]
