@@ -26,10 +26,10 @@
    "imgc": "hexby.ai",
    "img": "img/hexby.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "obvious": {
    "id": "obvious",
@@ -57,10 +57,10 @@
    "imgc": "obvious.ai",
    "img": "img/obvious.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "dow4": {
    "id": "dow4",
@@ -88,10 +88,10 @@
    "imgc": "walk-through.games",
    "img": "img/dow4.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "park": {
    "id": "park",
@@ -119,10 +119,10 @@
    "imgc": "walk-through.games",
    "img": "img/cities.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "rayman": {
    "id": "rayman",
@@ -150,10 +150,10 @@
    "imgc": "walk-through.games",
    "img": "img/rayman.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "aroti": {
    "id": "aroti",
@@ -181,10 +181,10 @@
    "imgc": "globenewswire",
    "img": "img/aroti.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "drtulu": {
    "id": "drtulu",
@@ -212,10 +212,10 @@
    "imgc": "allenai.org",
    "img": "img/allenai.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "prism": {
    "id": "prism",
@@ -243,10 +243,10 @@
    "imgc": "قناص الجديد (صورة رمزية)",
    "img": "img/tile_software.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "docker": {
    "id": "docker",
@@ -274,10 +274,10 @@
    "imgc": "docker.com",
    "img": "img/docker.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "air": {
    "id": "air",
@@ -305,10 +305,10 @@
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "glasses": {
    "id": "glasses",
@@ -336,10 +336,10 @@
    "imgc": "Google Play",
    "img": "img/glasses.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "taeyeon": {
    "id": "taeyeon",
@@ -367,10 +367,10 @@
    "imgc": "قناص الجديد (صورة رمزية)",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "msfood": {
    "id": "msfood",
@@ -398,10 +398,10 @@
    "imgc": "الفطيم",
    "img": "img/msfood.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "chatgptforce": {
    "id": "chatgptforce",
@@ -429,10 +429,10 @@
    "imgc": "Salesforce",
    "img": "img/sf.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ha202612": {
    "id": "ha202612",
@@ -460,10 +460,10 @@
    "imgc": "home-assistant.io",
    "img": "img/ha.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "opera143": {
    "id": "opera143",
@@ -491,10 +491,10 @@
    "imgc": "Opera",
    "img": "img/opera.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ozempicpill": {
    "id": "ozempicpill",
@@ -525,7 +525,7 @@
    "checked": "2026-12-04 09:04 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "hawdi": {
    "id": "hawdi",
@@ -553,10 +553,10 @@
    "imgc": "قناص الجديد (صورة رمزية)",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "purplegold": {
    "id": "purplegold",
@@ -584,10 +584,10 @@
    "imgc": "قناص الجديد (صورة رمزية)",
    "img": "img/tile_coin.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "onjeddah": {
    "id": "onjeddah",
@@ -615,10 +615,10 @@
    "imgc": "On (بيان الافتتاح)",
    "img": "img/onjeddah.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ideaboxhands": {
    "id": "ideaboxhands",
@@ -646,10 +646,10 @@
    "imgc": "لا صورة",
    "img": "img/tile_ideas.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "habba": {
    "id": "habba",
@@ -677,11 +677,11 @@
    "imgc": "مكتبات الشروق",
    "img": "img/habba.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "fit": "contain",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "pillowfort": {
    "id": "pillowfort",
@@ -709,10 +709,10 @@
    "imgc": "Google",
    "img": "img/pillowfort.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "medgemma2": {
    "id": "medgemma2",
@@ -740,10 +740,10 @@
    "imgc": "Google Research",
    "img": "img/medgemma2.jpg",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "velexbru": {
    "id": "velexbru",
@@ -771,12 +771,12 @@
    "imgc": "لا صورة",
    "img": "img/tile_medical.png",
    "code": "200",
-   "checked": "2026-12-04 13:53 القاهرة",
+   "checked": "2026-12-05 08:47 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   }
  },
- "updated": "2026-12-04 13:53 القاهرة",
- "updated_iso": "2026-12-04"
+ "updated": "2026-12-05 08:47 القاهرة",
+ "updated_iso": "2026-12-05"
 }
