@@ -2,24 +2,24 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-05 12:03 القاهرة",
- "generated_iso": "2026-12-05T12:03:38.951233",
+ "generated": "2026-12-06 08:49 القاهرة",
+ "generated_iso": "2026-12-06T08:49:06.061584",
  "counts": {
-  "items": 27,
+  "items": 35,
   "visible_sections": 17,
-  "verified": 27,
-  "total_in_archive": 27
+  "verified": 35,
+  "total_in_archive": 35
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 7
+   "count": 9
   },
   {
    "slug": "software",
    "name": "برامج الكمبيوتر",
-   "count": 4
+   "count": 5
   },
   {
    "slug": "apps",
@@ -29,7 +29,7 @@
   {
    "slug": "games",
    "name": "الألعاب",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "armusic",
@@ -39,7 +39,7 @@
   {
    "slug": "music",
    "name": "أغاني أجنبية",
-   "count": 1
+   "count": 2
   },
   {
    "slug": "books",
@@ -49,12 +49,12 @@
   {
    "slug": "medical",
    "name": "اكتشافات طبية",
-   "count": 2
+   "count": 3
   },
   {
    "slug": "cars",
    "name": "سيارات",
-   "count": 1
+   "count": 2
   },
   {
    "slug": "shops",
@@ -74,7 +74,7 @@
   {
    "slug": "products",
    "name": "منتجات جديدة",
-   "count": 1
+   "count": 2
   },
   {
    "slug": "news",
@@ -117,7 +117,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -139,7 +139,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -161,7 +161,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -183,7 +183,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -205,7 +205,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -227,7 +227,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -249,7 +249,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -271,7 +271,7 @@
    "srcn": "prismlauncher.org",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -293,7 +293,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -315,7 +315,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -337,7 +337,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +359,7 @@
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -381,7 +381,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -403,7 +403,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -425,7 +425,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -447,7 +447,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -491,7 +491,7 @@
    "srcn": "aljadeed.tv",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -513,7 +513,7 @@
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -535,7 +535,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -557,7 +557,7 @@
    "srcn": "capcut.com/features",
    "imgc": "CapCut",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -579,7 +579,7 @@
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "مكتبات الشروق",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -601,7 +601,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +623,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -645,7 +645,7 @@
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -667,7 +667,7 @@
    "srcn": "huggingface.co (مدونة Hugging Face)",
    "imgc": "Hugging Face",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   },
   {
@@ -689,7 +689,183 @@
    "srcn": "Lotus Technology عبر GlobeNewswire",
    "imgc": "Lotus Cars",
    "code": "200",
-   "checked": "2026-12-05 12:03 القاهرة",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "minimaxm4",
+   "n": "MiniMax M4",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "نموذج متعدد الوسائط",
+   "blurb": "أعلنت MiniMax نموذجها M4: 2.74 تريليون معامل إجمالي و66 مليارا نشطة لكل رمز، وسياق مليون رمز. سعر الـAPI المعلن 0.80 دولار لكل مليون رمز إدخال و3.10 دولار لكل مليون إخراج.",
+   "url": "https://www.minimax.io/blog/m4",
+   "btn": "صفحة الإعلان والتقرير الفني",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "API: 0.80$ لكل مليون إدخال · 3.10$ لكل مليون إخراج",
+   "free": false,
+   "date": "4 ديسمبر 2026",
+   "iso": "2026-12-04",
+   "src": "https://www.minimax.io/blog/m4",
+   "srcn": "minimax.io",
+   "imgc": "minimax.io",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "amazonergo",
+   "n": "Amazon Ergo",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "نموذج مفتوح الأوزان",
+   "blurb": "نموذج مفتوح الأوزان من Amazon للبرمجة ووكلاء العمل: 74.2% على DeepSWE و46.2% على Terminal-Bench 4.0، وتقول الشركة إنه الأول بين النماذج الأمريكية المفتوحة في سبعة اختبارات برمجة.",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "btn": "صفحة الإعلان الرسمية",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "مفتوح الأوزان (التسعير غير مذكور في الإعلان)",
+   "free": true,
+   "date": "1 ديسمبر 2026",
+   "iso": "2026-12-01",
+   "src": "https://www.aboutamazon.com/amazon-ergo",
+   "srcn": "aboutamazon.com",
+   "imgc": "aboutamazon.com",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "avancier",
+   "n": "Honda Avancier الجديدة",
+   "cat": "cars",
+   "sec": "cars",
+   "catn": "سيارات",
+   "sub": "أول موديل في جيل الهجين الجديد",
+   "blurb": "أطلقت هوندا الطراز في تايلاند بسعر 1,889,000 بات: أول سيارة في جيل هجين جديد، بمنصة جديدة وشعار H جديد وتحديثات OTA وHonda SENSING 360. تايلاند أول سوق في العالم.",
+   "url": "https://www.honda.co.th/en/news/allnewhondaavancierofficiallaunch",
+   "btn": "بيان هوندا تايلاند الرسمي",
+   "kind": "صفحة الشركة الرسمية (هوندا تايلاند)",
+   "price": "1,889,000 بات تايلاندي (سعر الإطلاق في تايلاند)",
+   "free": false,
+   "date": "1 ديسمبر 2026",
+   "iso": "2026-12-01",
+   "src": "https://www.honda.co.th/en/news/allnewhondaavancierofficiallaunch",
+   "srcn": "honda.co.th",
+   "imgc": "Honda Thailand",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "specs",
+   "n": "نظارة Snap SPECS",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "حاسوب مستقل على الرأس",
+   "blurb": "بدأت Snap شحن نظارة SPECS لمن طلبها مسبقا: حاسوب مستقل داخل الإطار، ونحو 50 عدسة عند الإطلاق، وترجمة وشرح فوري بـ60 لغة. الطلبات الجديدة تُشحن في 2027.",
+   "url": "https://newsroom.snap.com/specs-start-shipping-today",
+   "btn": "بيان Snap الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "غير مذكور في البيان",
+   "free": false,
+   "date": "3 ديسمبر 2026",
+   "iso": "2026-12-03",
+   "src": "https://newsroom.snap.com/specs-start-shipping-today",
+   "srcn": "newsroom.snap.com",
+   "imgc": "Snap Inc.",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "notionnotetaker",
+   "n": "Notion Notetaker",
+   "cat": "software",
+   "sec": "software",
+   "catn": "برامج الكمبيوتر",
+   "sub": "مدوّن اجتماعات داخل Notion",
+   "blurb": "مدوّن اجتماعات مدمج في Notion: تفريغ وتلخيص الملاحظات داخل مساحة العمل، وتمييز المتحدثين عند استخدام Zoom أو Google Meet، وتحكم في من يرى الملاحظة وسياسة الاحتفاظ بالتسجيل.",
+   "url": "https://www.notion.com/releases/2026-12-01",
+   "btn": "صفحة الإصدار الرسمية",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "داخل Notion (التسعير غير مذكور في الإعلان)",
+   "free": false,
+   "date": "1 ديسمبر 2026",
+   "iso": "2026-12-01",
+   "src": "https://www.notion.com/releases/2026-12-01",
+   "srcn": "notion.com",
+   "imgc": "notion.com",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "rocmarci2",
+   "n": "Roc Marciano: Mount Marci II",
+   "cat": "music",
+   "sec": "music",
+   "catn": "أغاني أجنبية",
+   "sub": "ألبوم راب، 12 مسارا",
+   "blurb": "صدر الألبوم في 5 ديسمبر عبر Roc Nation Distribution: 12 مسارا من إنتاج Roc Marciano بالكامل، وفيه Q-Tip وAction Bronson وErrol Holden.",
+   "url": "https://ffm.to/mountmarci2",
+   "btn": "استمع على منصتك المفضلة",
+   "kind": "رابط رسمي للألبوم",
+   "price": "بث على المنصات",
+   "free": false,
+   "date": "5 ديسمبر 2026",
+   "iso": "2026-12-05",
+   "src": "https://www.thehypemagazine.com/2026/12/05/roc-marciano-releases-mount-marci-ii-with-q-tip/",
+   "srcn": "thehypemagazine.com",
+   "imgc": "ffm.to (الغلاف الرسمي للألبوم)",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "kimon",
+   "n": "KIMON: Eight Demons of the Gate",
+   "cat": "games",
+   "sec": "games",
+   "catn": "الألعاب",
+   "sub": "أكشن ومترويدفينيا ساموراي",
+   "blurb": "لعبة 2.5D عن رونين ملعون يصطاد ثمانية شياطين في اليابان عام 1603، وكل شيطان يقتله يمنحه قوته ويفتح طرقا جديدة. صدرت على Epic Games Store بسعر 8.99 دولار لويندوز، وقادمة إلى Steam.",
+   "url": "https://kimon.mediaverselabs.com/",
+   "btn": "صفحة اللعبة الرسمية",
+   "kind": "صفحة المطور الرسمية",
+   "price": "8.99$ على Epic Games Store",
+   "free": false,
+   "date": "5 ديسمبر 2026",
+   "iso": "2026-12-05",
+   "src": "https://www.gamespress.com/KIMON-Eight-Demons-of-the-Gate-Out-Now-on-the-Epic-Games-Store",
+   "srcn": "gamespress.com (بيان النشر)",
+   "imgc": "MediaVerse Labs",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "ekitna",
+   "n": "EKITNA: موافقة FDA لعلاج GIST",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "bezuclastinib مع sunitinib",
+   "blurb": "وافقت FDA في 24 نوفمبر على دواء bezuclastinib (Ekitna) مع sunitinib لعلاج البالغين بأورام GIST المتقدمة بعد علاج سابق بـimatinib. في دراسة PEAK (413 مريضا) كان البقاء بدون تقدم 16.5 شهرا ومعدل الاستجابة 46%.",
+   "url": "https://www.dana-farber.org/newsroom/news-releases/2026/fda-approves-bezuclastinib-in-combination-with-sunitinib-as-new-second-line-therapy-for-patients-with-gist-based-on-dana-farber-led-peak-study",
+   "btn": "بيان Dana-Farber عن الموافقة",
+   "kind": "بيان مؤسسة رسمية",
+   "price": "دواء بوصفة (السعر غير مذكور)",
+   "free": false,
+   "date": "24 نوفمبر 2026",
+   "iso": "2026-11-24",
+   "src": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+   "srcn": "fda.gov (صفحة الموافقة) + dana-farber.org",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
+   "code": "200",
+   "checked": "2026-12-06 08:49 القاهرة",
    "ok": 1
   }
  ]
