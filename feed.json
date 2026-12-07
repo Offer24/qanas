@@ -2,13 +2,13 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-06 12:19 القاهرة",
- "generated_iso": "2026-12-06T12:19:41.747964",
+ "generated": "2026-12-07 08:50 القاهرة",
+ "generated_iso": "2026-12-07T08:50:22.670538",
  "counts": {
-  "items": 35,
+  "items": 40,
   "visible_sections": 17,
-  "verified": 35,
-  "total_in_archive": 35
+  "verified": 40,
+  "total_in_archive": 40
  },
  "sections": [
   {
@@ -49,12 +49,12 @@
   {
    "slug": "medical",
    "name": "اكتشافات طبية",
-   "count": 3
+   "count": 5
   },
   {
    "slug": "cars",
    "name": "سيارات",
-   "count": 2
+   "count": 3
   },
   {
    "slug": "shops",
@@ -74,12 +74,12 @@
   {
    "slug": "products",
    "name": "منتجات جديدة",
-   "count": 2
+   "count": 3
   },
   {
    "slug": "news",
    "name": "ترندات أخبار",
-   "count": 1
+   "count": 2
   },
   {
    "slug": "prices-gold",
@@ -117,7 +117,7 @@
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -139,7 +139,7 @@
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -161,7 +161,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -183,7 +183,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -205,7 +205,7 @@
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -227,7 +227,7 @@
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -249,7 +249,7 @@
    "srcn": "allenai.org",
    "imgc": "allenai.org",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -271,7 +271,7 @@
    "srcn": "prismlauncher.org",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -293,7 +293,7 @@
    "srcn": "docker.com",
    "imgc": "docker.com",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -315,7 +315,7 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -337,7 +337,7 @@
    "srcn": "9to5google.com",
    "imgc": "Google Play",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +359,7 @@
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -381,7 +381,7 @@
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -403,7 +403,7 @@
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -425,7 +425,7 @@
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -447,7 +447,7 @@
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -491,7 +491,7 @@
    "srcn": "aljadeed.tv",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -513,7 +513,7 @@
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -535,7 +535,7 @@
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -557,7 +557,7 @@
    "srcn": "capcut.com/features",
    "imgc": "CapCut",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -579,7 +579,7 @@
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "مكتبات الشروق",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -601,7 +601,7 @@
    "srcn": "blog.google",
    "imgc": "Google",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +623,7 @@
    "srcn": "research.google",
    "imgc": "Google Research",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -645,7 +645,7 @@
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -667,7 +667,7 @@
    "srcn": "huggingface.co (مدونة Hugging Face)",
    "imgc": "Hugging Face",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -689,7 +689,7 @@
    "srcn": "Lotus Technology عبر GlobeNewswire",
    "imgc": "Lotus Cars",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -711,7 +711,7 @@
    "srcn": "minimax.io",
    "imgc": "minimax.io",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -733,7 +733,7 @@
    "srcn": "aboutamazon.com",
    "imgc": "aboutamazon.com",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -755,7 +755,7 @@
    "srcn": "honda.co.th",
    "imgc": "Honda Thailand",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -777,7 +777,7 @@
    "srcn": "newsroom.snap.com",
    "imgc": "Snap Inc.",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -799,7 +799,7 @@
    "srcn": "notion.com",
    "imgc": "notion.com",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -819,9 +819,9 @@
    "iso": "2026-12-05",
    "src": "https://www.thehypemagazine.com/2026/12/05/roc-marciano-releases-mount-marci-ii-with-q-tip/",
    "srcn": "thehypemagazine.com",
-   "imgc": "ffm.to (الغلاف الرسمي للألبوم)",
+   "imgc": "رمزية من قناص الجديد: غلاف الألبوم الرسمي فيه صورة طفل، وسياستنا تمنع صور الأشخاص. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية بلا أشخاص يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -843,7 +843,7 @@
    "srcn": "gamespress.com (بيان النشر)",
    "imgc": "MediaVerse Labs",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -865,7 +865,117 @@
    "srcn": "fda.gov (صفحة الموافقة) + dana-farber.org",
    "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
    "code": "200",
-   "checked": "2026-12-06 12:19 القاهرة",
+   "checked": "2026-12-07 08:50 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "gazyva",
+   "n": "Gazyva: أول موافقة FDA للذئبة الحمراء",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "obinutuzumab لمرض SLE",
+   "blurb": "وافقت FDA في 4 ديسمبر على Gazyva/Gazyvaro (obinutuzumab) للبالغين المصابين بالذئبة الحمراء الجهازية المتوسطة إلى الشديدة مع العلاج المعتاد. حسب بيان Roche: في تجربة ALLEGORY (نحو 300 مريض) وصل 76.7% إلى تحسن SRI-4 عند الأسبوع 52 مقابل 53.5% بالدواء الوهمي، وجرعتان في السنة بعد العام الأول.",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "btn": "بيان Roche الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "دواء بوصفة (السعر غير مذكور)",
+   "free": false,
+   "date": "4 ديسمبر 2026",
+   "iso": "2026-12-04",
+   "src": "https://www.roche.com/media/releases/med-cor-2026-12-04",
+   "srcn": "roche.com",
+   "imgc": "رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية يُستبدل العنصر",
+   "code": "200",
+   "checked": "2026-12-07 08:50 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "gomosdi",
+   "n": "GOMOSDI: موافقة FDA لأول biosimilar للجوليموماب",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "AVT05 من Alvotech",
+   "blurb": "وافقت FDA على AVT05 من Alvotech باسم GOMOSDI (قلم وحقنة معبأة) وGOMOSDI VICI (فيال) كثاني/من أوائل بدائل الجوليموماب المعتمدة في أمريكا، ولـTeva حقوق التسويق الحصرية هناك. حسب بيان الشركة هذه خامس موافقة أمريكية لها.",
+   "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
+   "btn": "بيان Alvotech الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "دواء بوصفة (السعر غير مذكور)",
+   "free": false,
+   "date": "4 ديسمبر 2026",
+   "iso": "2026-12-04",
+   "src": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
+   "srcn": "alvotech.com",
+   "imgc": "Alvotech",
+   "code": "200",
+   "checked": "2026-12-07 08:50 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "qai16700",
+   "n": "QNAP QAI-16700 Edge AI NAS",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "ناس للذكاء الاصطناعي المحلي",
+   "blurb": "جهاز تخزين مكتبي بمعالج AMD Ryzen 9 7900 وتوسعة كرت شاشة، يجمع أقراص HDD وNVMe لتشغيل نماذج ذكاء اصطناعي محليا بلا خروج البيانات من الشبكة. أعلنته QNAP في 7 ديسمبر.",
+   "url": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+   "btn": "بيان QNAP الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "غير مذكور في الإعلان",
+   "free": false,
+   "date": "7 ديسمبر 2026",
+   "iso": "2026-12-07",
+   "src": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+   "srcn": "qnap.com",
+   "imgc": "QNAP",
+   "code": "200",
+   "checked": "2026-12-07 08:50 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "android18",
+   "n": "Android 18: أول بيتا",
+   "cat": "news",
+   "sec": "news",
+   "catn": "ترندات أخبار",
+   "sub": "إصدار مطورين",
+   "blurb": "أصدرت Google أول بيتا من Android 18 في 4 ديسمبر: حدود ذاكرة مرنة لكل عملية للخدمات الخلفية، وكاميرا داخلية في منتقي الصور، وMessageQueue بلا أقفال، وتجميع نفايات زمني في ART، مع إصدارات كل أسبوعين عبر تحديثات OTA.",
+   "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+   "btn": "إعلان Google الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "مجاني (تحديث نظام)",
+   "free": true,
+   "date": "4 ديسمبر 2026",
+   "iso": "2026-12-04",
+   "src": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+   "srcn": "developer.android.com",
+   "imgc": "Google",
+   "code": "200",
+   "checked": "2026-12-07 08:50 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "innova",
+   "n": "Toyota Innova HyCross Flex Hybrid",
+   "cat": "cars",
+   "sec": "cars",
+   "catn": "سيارات",
+   "sub": "أول هجين مرن في الهند",
+   "blurb": "أطلقت تويوتا كيرلوسكار في الهند أول سيارة هجين مرن هناك: محرك TNGA سعة 2.0 لتر يعمل بأي خلطة بنزين من E20 إلى E85 مع نظام هجين ذاتي الشحن من الجيل الخامس، و7 أو 8 مقاعد، وToyota Safety Sense 3.0.",
+   "url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html",
+   "btn": "بيان تويوتا الهند الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "السعر غير مذكور في بيان الشركة",
+   "free": false,
+   "date": "25 نوفمبر 2026",
+   "iso": "2026-11-25",
+   "src": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html",
+   "srcn": "toyotabharat.com",
+   "imgc": "رمزية من قناص الجديد: بيان تويوتا فيه صورة السيارة مع مسؤولين في الافتتاح، ومفيش صورة رسمية بلا أشخاص. تاريخ المراجعة 19 ديسمبر 2026: إن لم توجد صورة رسمية بلا أشخاص يُستبدل العنصر",
+   "code": "200",
+   "checked": "2026-12-07 08:50 القاهرة",
    "ok": 1
   }
  ]
