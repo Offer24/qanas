@@ -2,8 +2,8 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-08 09:10 القاهرة",
- "generated_iso": "2026-12-08T09:10:22.040768",
+ "generated": "2026-12-08 12:18 القاهرة",
+ "generated_iso": "2026-12-08T12:18:19.730668",
  "counts": {
   "items": 45,
   "visible_sections": 17,
@@ -116,9 +116,10 @@
    "src": "https://www.otsuka.co.jp/en/company/newsreleases/2026/20261208_1.html",
    "srcn": "otsuka.co.jp",
    "imgc": "Otsuka (شعار الشركة من صفحتها الرسمية)",
+   "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -139,9 +140,10 @@
    "src": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
    "srcn": "qnap.com",
    "imgc": "QNAP",
+   "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -162,9 +164,10 @@
    "src": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
    "srcn": "huggingface.co",
    "imgc": "inclusionAI على Hugging Face",
+   "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -185,9 +188,10 @@
    "src": "https://www.jsw.in/newsroom/press-releases/jsw-motors-debuts-as-new-energy-car-brand/",
    "srcn": "jsw.in",
    "imgc": "JSW Motors (صورة السيارة من البيان الرسمي، بلا أشخاص)",
+   "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -208,9 +212,10 @@
    "src": "https://store.steampowered.com/app/3734220/",
    "srcn": "store.steampowered.com",
    "imgc": "Eschatology Entertainment (لقطة من صفحة Steam الرسمية)",
+   "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -231,9 +236,10 @@
    "src": "https://www.alcon.com/media-release/alcon-expands-waterinnovations-portfolio-fda-approval-and-launch-precision1/",
    "srcn": "alcon.com",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية للمنتج. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -254,9 +260,10 @@
    "src": "https://www.thehypemagazine.com/2026/12/05/roc-marciano-releases-mount-marci-ii-with-q-tip/",
    "srcn": "thehypemagazine.com",
    "imgc": "صورة رمزية من قناص الجديد: غلاف الألبوم الرسمي فيه صورة طفل. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -277,9 +284,10 @@
    "src": "https://www.gamespress.com/KIMON-Eight-Demons-of-the-Gate-Out-Now-on-the-Epic-Games-Store",
    "srcn": "gamespress.com (بيان النشر)",
    "imgc": "MediaVerse Labs",
+   "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -300,9 +308,10 @@
    "src": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
    "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -323,9 +332,10 @@
    "src": "https://huggingface.co/blog/qwen4",
    "srcn": "huggingface.co (مدونة Hugging Face)",
    "imgc": "Hugging Face",
+   "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -346,9 +356,10 @@
    "src": "https://www.minimax.io/blog/m4",
    "srcn": "minimax.io",
    "imgc": "minimax.io",
+   "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -369,9 +380,10 @@
    "src": "https://www.capcut.com/features",
    "srcn": "capcut.com/features",
    "imgc": "CapCut",
+   "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -392,9 +404,10 @@
    "src": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
    "srcn": "alvotech.com",
    "imgc": "Alvotech",
+   "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -415,9 +428,10 @@
    "src": "https://www.roche.com/media/releases/med-cor-2026-12-04",
    "srcn": "roche.com",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -438,9 +452,10 @@
    "src": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
    "srcn": "developer.android.com",
    "imgc": "Google",
+   "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -461,9 +476,10 @@
    "src": "https://newsroom.snap.com/specs-start-shipping-today",
    "srcn": "newsroom.snap.com",
    "imgc": "Snap Inc.",
+   "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -484,9 +500,10 @@
    "src": "https://store.steampowered.com/app/4084710/",
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
+   "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -507,9 +524,10 @@
    "src": "https://www.spa.gov.sa/ar/2742235",
    "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_coin.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -530,9 +548,10 @@
    "src": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
    "srcn": "blog.google",
    "imgc": "Google",
+   "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -553,9 +572,10 @@
    "src": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
    "srcn": "research.google",
    "imgc": "Google Research",
+   "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -576,9 +596,10 @@
    "src": "https://store.steampowered.com/app/2272360/",
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
+   "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -599,9 +620,10 @@
    "src": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/",
    "srcn": "salesforce.com",
    "imgc": "Salesforce",
+   "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -622,9 +644,10 @@
    "src": "https://store.steampowered.com/app/4544310/",
    "srcn": "store.steampowered.com",
    "imgc": "walk-through.games",
+   "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -645,9 +668,10 @@
    "src": "https://blogs.opera.com/desktop/2026/12/opera-143-developer/",
    "srcn": "blogs.opera.com",
    "imgc": "Opera",
+   "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -668,9 +692,10 @@
    "src": "https://www.aljadeed.tv/entertainment/%D9%81%D9%86/597874/%D9%86%D8%A7%D8%B5%D9%8A%D9%81-%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%87%D9%88%D8%AF%D9%8A-%D8%B9%D9%8A%D9%88%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9/ar",
    "srcn": "aljadeed.tv",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -691,9 +716,10 @@
    "src": "https://www.home-assistant.io/blog/2026/12/02/release-202612/",
    "srcn": "home-assistant.io",
    "imgc": "home-assistant.io",
+   "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -714,9 +740,10 @@
    "src": "https://www.globenewswire.com/news-release/2026/12/02/3413803/0/en/the-lotus-eletre-x-arrives-in-the-uae.html",
    "srcn": "Lotus Technology عبر GlobeNewswire",
    "imgc": "Lotus Cars",
+   "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -737,6 +764,7 @@
    "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
    "srcn": "Novo Nordisk عبر PR Newswire",
    "imgc": "Novo Nordisk",
+   "img": "img/novo.jpg",
    "code": "200",
    "code_now": "403",
    "checked": "2026-12-08 08:56 القاهرة",
@@ -760,9 +788,10 @@
    "src": "https://prismlauncher.org/news/release-12.0.0/",
    "srcn": "prismlauncher.org",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -783,9 +812,10 @@
    "src": "https://obvious.ai/pricing",
    "srcn": "obvious.ai/pricing",
    "imgc": "obvious.ai",
+   "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -806,9 +836,10 @@
    "src": "https://www.notion.com/releases/2026-12-01",
    "srcn": "notion.com",
    "imgc": "notion.com",
+   "img": "img/notion.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -829,9 +860,10 @@
    "src": "https://www.alfuttaim.com/ar/articles/uaes-first-destination-ms-foodhall-is-now-open-dubai-festival-city-mall/",
    "srcn": "alfuttaim.com",
    "imgc": "الفطيم",
+   "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -852,9 +884,10 @@
    "src": "https://hexby.ai/pricing",
    "srcn": "hexby.ai/pricing",
    "imgc": "hexby.ai",
+   "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -875,9 +908,10 @@
    "src": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
    "srcn": "9to5google.com",
    "imgc": "Google Play",
+   "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -898,9 +932,10 @@
    "src": "https://allenai.org/blog/dr-tulu2",
    "srcn": "allenai.org",
    "imgc": "allenai.org",
+   "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -921,9 +956,10 @@
    "src": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
    "srcn": "docker.com",
    "imgc": "docker.com",
+   "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -944,9 +980,10 @@
    "src": "https://www.honda.co.th/en/news/allnewhondaavancierofficiallaunch",
    "srcn": "honda.co.th",
    "imgc": "Honda Thailand",
+   "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -967,9 +1004,10 @@
    "src": "https://www.aboutamazon.com/amazon-ergo",
    "srcn": "aboutamazon.com",
    "imgc": "aboutamazon.com",
+   "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -990,9 +1028,10 @@
    "src": "https://blog.jetbrains.com/air/2026/12/air-mobile-app/",
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
+   "img": "img/jb.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1013,9 +1052,10 @@
    "src": "https://taeyeon.girls-generation.jp/news/unspecial-release/",
    "srcn": "taeyeon.girls-generation.jp",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1036,9 +1076,10 @@
    "src": "https://www.globenewswire.com/news-release/2026/11/30/3412095/0/en/aroti-r1-brings-ai-ar-to-everyday-eyewear-at-219-with-prescription-lenses-from-59.html",
    "srcn": "globenewswire.com (بيان صحفي)",
    "imgc": "globenewswire",
+   "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1059,9 +1100,10 @@
    "src": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html",
    "srcn": "toyotabharat.com",
    "imgc": "صورة رمزية من قناص الجديد: صورة البيان فيها مسؤولون. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1082,9 +1124,10 @@
    "src": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
    "srcn": "fda.gov (صفحة الموافقة) + dana-farber.org",
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1105,9 +1148,10 @@
    "src": "https://press.on-running.com/on-opens-first-store-in-jeddah-at-westfield",
    "srcn": "press.on-running.com",
    "imgc": "On (بيان الافتتاح)",
+   "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   },
   {
@@ -1128,9 +1172,10 @@
    "src": "https://www.shorouknews.com/news/view.aspx?cdate=19112026&id=052e0c6c-7b49-4251-8311-d3ce8116d4f3",
    "srcn": "shorouknews.com (بوابة الشروق)",
    "imgc": "مكتبات الشروق",
+   "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-08 09:10 القاهرة",
+   "checked": "2026-12-08 12:18 القاهرة",
    "ok": 1
   }
  ]
