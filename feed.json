@@ -2,19 +2,19 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-10 08:59 القاهرة",
- "generated_iso": "2026-12-10T08:59:04.659495",
+ "generated": "2026-12-11 09:03 القاهرة",
+ "generated_iso": "2026-12-11T09:03:32.447039",
  "counts": {
-  "items": 51,
+  "items": 55,
   "visible_sections": 17,
-  "verified": 51,
-  "total_in_archive": 51
+  "verified": 55,
+  "total_in_archive": 55
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 12
+   "count": 14
   },
   {
    "slug": "software",
@@ -24,7 +24,7 @@
   {
    "slug": "apps",
    "name": "تطبيقات الجوال",
-   "count": 2
+   "count": 3
   },
   {
    "slug": "games",
@@ -74,7 +74,7 @@
   {
    "slug": "products",
    "name": "منتجات جديدة",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "news",
@@ -99,6 +99,54 @@
  ],
  "items": [
   {
+   "id": "yaberl3",
+   "n": "Yaber L3",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "بروجيكتور 1080p بإزاحة 30 درجة",
+   "blurb": "بروجيكتور منزلي بدقة 1080p أصلية وإضاءة تصل إلى 1200 لومن، بيقدر يعرض من زاوية جانبية حتى 30 درجة، وفيه نظام VIDAA للبث ومكبرا صوت JBL.",
+   "url": "https://www.yaber.com/products/yaber-l3-projector",
+   "btn": "صفحة المنتج الرسمية",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "449 دولارا (بدل 499) · حسب صفحة الشركة",
+   "free": false,
+   "date": "10 ديسمبر 2026",
+   "iso": "2026-12-10",
+   "src": "https://www.yaber.com/products/yaber-l3-projector",
+   "srcn": "yaber.com",
+   "imgc": "yaber.com",
+   "img": "img/yaber-l3.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-11 09:03 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "searchlivevisual",
+   "n": "Search Live بردود مرئية",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "البحث الصوتي بقى يعرض على الشاشة",
+   "blurb": "البحث الصوتي في تطبيق Google بقى يعرض تفاصيل وروابط على الشاشة أثناء الكلام: خطوات مصورة ومقارنات وقوائم متاجر، من غير ما تقاطع المحادثة.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "btn": "إعلان Google الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "مجاني داخل تطبيق Google · متاح عالميا الآن",
+   "free": true,
+   "date": "10 ديسمبر 2026",
+   "iso": "2026-12-10",
+   "src": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "srcn": "blog.google",
+   "imgc": "blog.google",
+   "img": "img/search-live-visual.png",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-11 09:03 القاهرة",
+   "ok": 1
+  },
+  {
    "id": "oppofindx10au",
    "n": "OPPO Find X10 على au",
    "cat": "products",
@@ -119,7 +167,55 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "geminotranscribe1",
+   "n": "Gemini Transcribe 1 وLive 1",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "تحويل كلام لدقة أعلى",
+   "blurb": "نموذجان لتحويل الكلام إلى نص من Google: الأول للبث المباشر في المحادثات الصوتية بـ88 لغة، والثاني لملفات صوت تصل إلى ثماني ساعات بترجمة زمنية وفصل حتى 8 متحدثين في التسجيلات القصيرة (أقل من 15 دقيقة).",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "btn": "إعلان Google الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "متاح للمطورين اليوم في Google AI Studio وGemini API · التسعير حسب الاستخدام",
+   "free": false,
+   "date": "10 ديسمبر 2026",
+   "iso": "2026-12-10",
+   "src": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "srcn": "blog.google",
+   "imgc": "blog.google",
+   "img": "img/gemini-transcribe-1.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-11 09:03 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "channels75",
+   "n": "Channels 7.5",
+   "cat": "apps",
+   "sec": "apps",
+   "catn": "تطبيقات الجوال",
+   "sub": "دعم iPhone Duo وتبويبات راجعة",
+   "blurb": "تحديث لتطبيق مشاهدة القنوات على iPhone وiPad وApple TV: دعم شاشات iPhone Duo القابلة للطي، ورجوع التبويبات، وصفوف وبطاقات جديدة في كل قسم.",
+   "url": "https://getchannels.com/2026/12/10/channels-7-5/",
+   "btn": "إعلان المطور الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "غير مذكور في الإعلان · التطبيق بيشتغل مع سيرفر Channels DVR",
+   "free": false,
+   "date": "10 ديسمبر 2026",
+   "iso": "2026-12-10",
+   "src": "https://getchannels.com/2026/12/10/channels-7-5/",
+   "srcn": "getchannels.com",
+   "imgc": "getchannels.com",
+   "img": "img/channels-7-5.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +239,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +263,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +287,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +311,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +335,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +359,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +383,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -311,7 +407,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +431,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +455,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +479,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -407,7 +503,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -431,7 +527,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +551,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +575,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +599,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +623,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +647,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +671,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +695,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +719,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +743,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +767,7 @@
    "img": "img/tile_coin.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +791,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +815,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +839,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +863,7 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +887,7 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -815,7 +911,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -839,7 +935,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +959,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -887,7 +983,7 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +1031,7 @@
    "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +1055,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -980,10 +1076,10 @@
    "src": "https://www.notion.com/releases/2026-12-01",
    "srcn": "notion.com",
    "imgc": "notion.com",
-   "img": "img/notion.jpg",
+   "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1007,7 +1103,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1127,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1151,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1079,7 +1175,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1103,7 +1199,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1127,7 +1223,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1247,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1173,9 +1269,9 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
-   "code": "200",
+   "code": "202",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1295,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1223,7 +1319,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1247,7 +1343,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1271,7 +1367,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1295,7 +1391,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   },
   {
@@ -1319,7 +1415,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-10 08:59 القاهرة",
+   "checked": "2026-12-11 09:03 القاهرة",
    "ok": 1
   }
  ]
