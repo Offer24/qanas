@@ -2,19 +2,19 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-11 09:03 القاهرة",
- "generated_iso": "2026-12-11T09:03:32.447039",
+ "generated": "2026-12-12 09:09 القاهرة",
+ "generated_iso": "2026-12-12T09:09:54.655136",
  "counts": {
-  "items": 55,
+  "items": 58,
   "visible_sections": 17,
-  "verified": 55,
-  "total_in_archive": 55
+  "verified": 58,
+  "total_in_archive": 58
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 14
+   "count": 16
   },
   {
    "slug": "software",
@@ -29,7 +29,7 @@
   {
    "slug": "games",
    "name": "الألعاب",
-   "count": 6
+   "count": 7
   },
   {
    "slug": "armusic",
@@ -99,6 +99,78 @@
  ],
  "items": [
   {
+   "id": "ioncorebreak",
+   "n": "ION: COREBREAK",
+   "cat": "games",
+   "sec": "games",
+   "catn": "الألعاب",
+   "sub": "ميكا في حرب آلات · 7.99 دولار",
+   "blurb": "لعبة تصويب نجاة ثنائية الأبعاد: تقود ميكا معلقة وسط جيوش آلات، تثبّت المدفع الأساسي وتجمع أسلحة مساندة وكروت تطوير لحد ما توصل لتيتان المنطقة وترجع بالغنيمة للهناجر.",
+   "url": "https://store.steampowered.com/app/5592230/",
+   "btn": "صفحة اللعبة الرسمية",
+   "kind": "صفحة المتجر الرسمية",
+   "price": "7.99 دولار · فيه نسخة تجريبية مجانية",
+   "free": false,
+   "date": "11 ديسمبر 2026",
+   "iso": "2026-12-11",
+   "src": "https://store.steampowered.com/app/5592230/",
+   "srcn": "store.steampowered.com",
+   "imgc": "store.steampowered.com",
+   "img": "img/ion-corebreak.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-12 09:09 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "gpt63astra",
+   "n": "GPT-6.3 Astra",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "نموذج OpenAI للبرمجة والهندسة",
+   "blurb": "نموذج من OpenAI متخصص في البرمجة والهندسة: بيتبع أسلوب المشروع في الكود، وبيصمم واجهات أفضل، وسجل 89.6% في اختبار ترحيل الأكواد بين اللغات، وسرعته في الـAPI زادت 25%.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "btn": "إعلان OpenAI الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "ضمن ChatGPT Plus وPro وBusiness · الـAPI حسب الاستخدام",
+   "free": false,
+   "date": "11 ديسمبر 2026",
+   "iso": "2026-12-11",
+   "src": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "srcn": "openai.com",
+   "imgc": "openai.com",
+   "img": "img/gpt63-astra.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-12 09:09 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "clef2",
+   "n": "Clef 2 على Workers AI",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "نموذج قرار متعدد الوسائط",
+   "blurb": "نموذج قرار من Cloudflare يقرأ النص وJSON والصور في طلب واحد: بيقبل حتى 32 صورة للمرة، بيرد في حوالي 100 مللي ثانية، وأوزانه مفتوحة بترخيص Apache 2.0 على Hugging Face.",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+   "btn": "إعلان Cloudflare الرسمي",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "0.24 دولار لكل مليون توكن إدخال · مفيش مقابل على الإخراج",
+   "free": false,
+   "date": "11 ديسمبر 2026",
+   "iso": "2026-12-11",
+   "src": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+   "srcn": "developers.cloudflare.com",
+   "imgc": "developers.cloudflare.com",
+   "img": "img/clef2.png",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-12 09:09 القاهرة",
+   "ok": 1
+  },
+  {
    "id": "yaberl3",
    "n": "Yaber L3",
    "cat": "products",
@@ -119,7 +191,7 @@
    "img": "img/yaber-l3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +215,7 @@
    "img": "img/search-live-visual.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +239,7 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +263,7 @@
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +287,7 @@
    "img": "img/channels-7-5.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +311,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +335,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +359,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -311,7 +383,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +407,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +431,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +455,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -407,7 +479,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -431,7 +503,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +527,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +551,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +575,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +599,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +623,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +647,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +671,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +695,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +719,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +743,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +767,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +791,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +815,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +839,7 @@
    "img": "img/tile_coin.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +863,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -815,7 +887,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -839,7 +911,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +935,7 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -887,7 +959,7 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -911,7 +983,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +1007,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +1031,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -983,7 +1055,7 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1103,7 @@
    "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1127,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1079,7 +1151,7 @@
    "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1103,7 +1175,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1127,7 +1199,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1223,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1175,7 +1247,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1271,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1223,7 +1295,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1247,7 +1319,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1271,7 +1343,7 @@
    "img": "img/jb.jpg",
    "code": "202",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1295,7 +1367,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1319,7 +1391,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1343,7 +1415,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1367,7 +1439,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1391,7 +1463,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   },
   {
@@ -1415,7 +1487,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-11 09:03 القاهرة",
+   "checked": "2026-12-12 09:09 القاهرة",
    "ok": 1
   }
  ]
