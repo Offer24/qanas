@@ -2,13 +2,13 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-12 09:09 القاهرة",
- "generated_iso": "2026-12-12T09:09:54.655136",
+ "generated": "2026-12-13 15:15 القاهرة",
+ "generated_iso": "2026-12-13T15:15:38.302211",
  "counts": {
-  "items": 58,
+  "items": 60,
   "visible_sections": 17,
-  "verified": 58,
-  "total_in_archive": 58
+  "verified": 60,
+  "total_in_archive": 60
  },
  "sections": [
   {
@@ -29,12 +29,12 @@
   {
    "slug": "games",
    "name": "الألعاب",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "armusic",
    "name": "أغاني عربية",
-   "count": 1
+   "count": 2
   },
   {
    "slug": "music",
@@ -99,6 +99,54 @@
  ],
  "items": [
   {
+   "id": "ashcovenant",
+   "n": "Ash of the Covenant",
+   "cat": "games",
+   "sec": "games",
+   "catn": "الألعاب",
+   "sub": "أكشن روجلايك · 15.99 دولار",
+   "blurb": "لعبة أكشن روجلايك سريعة من Divine Studios صدرت في 12 ديسمبر: تنزل 15 مستوى من الموتى والشياطين، وتختار واحدة من أربع نهايات، وتلعب فردي أو تعاون أونلاين. سعرها 15.99 دولار بخصم إطلاق 20% عن 19.99 دولار ينتهي 19 ديسمبر.",
+   "url": "https://store.steampowered.com/app/4340180/Ash_of_the_Covenant/",
+   "btn": "صفحة اللعبة الرسمية",
+   "kind": "صفحة المتجر الرسمية",
+   "price": "15.99 دولار بخصم إطلاق 20% حتى 19 ديسمبر · السعر الأصلي 19.99 دولار",
+   "free": false,
+   "date": "12 ديسمبر 2026",
+   "iso": "2026-12-12",
+   "src": "https://store.steampowered.com/app/4340180/Ash_of_the_Covenant/",
+   "srcn": "store.steampowered.com",
+   "imgc": "store.steampowered.com",
+   "img": "img/ash-covenant.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-13 15:15 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "namirarohi",
+   "n": "حمزة نمرة: ألبوم روحي فيها",
+   "cat": "armusic",
+   "sec": "armusic",
+   "catn": "أغاني عربية",
+   "sub": "ألبوم غنائي كامل · 2026",
+   "blurb": "ألبوم حمزة نمرة الجديد نزل في 11 ديسمبر 2026 على قناته الرسمية على يوتيوب ومنصات الموسيقى: أغنية «روحي فيها» ليها فيديو رسمي مدته 4:14 على القناة، والألبوم كامل متاح للاستماع من رابط الألبوم الرسمي اللي في وصف الفيديو.",
+   "url": "https://www.youtube.com/watch?v=GG4WXsw23VM",
+   "btn": "الفيديو الرسمي على يوتيوب",
+   "kind": "القناة الرسمية للفنان",
+   "price": "الاستماع مجاني على يوتيوب · منصات البث حسب اشتراكك",
+   "free": true,
+   "date": "11 ديسمبر 2026",
+   "iso": "2026-12-11",
+   "src": "https://AlbumRohiFeeha.lnk.to/b6P0bk9J",
+   "srcn": "الرابط الرسمي للألبوم (lnk.to)",
+   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_music.png",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-13 15:15 القاهرة",
+   "ok": 1
+  },
+  {
    "id": "ioncorebreak",
    "n": "ION: COREBREAK",
    "cat": "games",
@@ -119,7 +167,7 @@
    "img": "img/ion-corebreak.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +191,7 @@
    "img": "img/gpt63-astra.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +215,7 @@
    "img": "img/clef2.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +239,7 @@
    "img": "img/yaber-l3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +263,7 @@
    "img": "img/search-live-visual.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +287,7 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +311,7 @@
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +335,7 @@
    "img": "img/channels-7-5.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -301,7 +349,7 @@
    "url": "https://store.steampowered.com/app/4484810/Winter_Whiskers/",
    "btn": "صفحة اللعبة على Steam",
    "kind": "متجر رسمي",
-   "price": "السعر لم يُعلن على Steam وقت الفحص · صدرت 9 ديسمبر 2026",
+   "price": "4.79 دولار بخصم 20% من 5.99 دولار · صدرت 9 ديسمبر 2026",
    "free": false,
    "date": "9 ديسمبر 2026",
    "iso": "2026-12-09",
@@ -311,7 +359,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +383,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +407,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +431,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -407,7 +455,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -431,7 +479,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +503,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +527,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +551,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +575,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +599,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +623,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +647,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +671,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +695,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +719,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +743,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +767,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +791,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +815,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +839,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -815,31 +863,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "purplegold",
-   "n": "جنيه سعودي من الذهب البنفسجي",
-   "cat": "news",
-   "sec": "news",
-   "catn": "ترندات أخبار",
-   "sub": "عملة تذكارية · السعودية",
-   "blurb": "اعتمد الملك سلمان إصدار البنك المركزي السعودي «ساما» لجنيه عربي سعودي من الذهب البنفسجي النادر، وجنيه من الذهب الأصفر، وورقة بوليمر فئة 300 ريال، بمناسبة 300 عام على تأسيس الدولة السعودية. سُك في الدرعية عام 1448هـ، ووكالة الأنباء السعودية تصفه بأنه الأول من نوعه عالميا.",
-   "url": "https://www.sama.gov.sa/ar-sa/Currency/Pages/pg.aspx",
-   "btn": "صفحة الإصدار على موقع البنك المركزي",
-   "kind": "البنك المركزي السعودي",
-   "price": "لا سعر بيع معلن في المصادر الرسمية",
-   "free": false,
-   "date": "3 ديسمبر 2026",
-   "iso": "2026-12-03",
-   "src": "https://www.spa.gov.sa/ar/2742235",
-   "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_coin.png",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +887,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -887,7 +911,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -911,7 +935,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +959,31 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "purplegold",
+   "n": "جنيه سعودي من الذهب البنفسجي",
+   "cat": "news",
+   "sec": "news",
+   "catn": "ترندات أخبار",
+   "sub": "عملة تذكارية · السعودية",
+   "blurb": "اعتمد الملك سلمان إصدار البنك المركزي السعودي «ساما» لجنيه عربي سعودي من الذهب البنفسجي النادر، وجنيه من الذهب الأصفر، وورقة بوليمر فئة 300 ريال، بمناسبة 300 عام على تأسيس الدولة السعودية. سُك في الدرعية عام 1448هـ، ووكالة الأنباء السعودية تصفه بأنه الأول من نوعه عالميا.",
+   "url": "https://www.sama.gov.sa/ar-sa/Currency/Pages/pg.aspx",
+   "btn": "صفحة الإصدار على موقع البنك المركزي",
+   "kind": "البنك المركزي السعودي",
+   "price": "لا سعر بيع معلن في المصادر الرسمية",
+   "free": false,
+   "date": "3 ديسمبر 2026",
+   "iso": "2026-12-03",
+   "src": "https://www.spa.gov.sa/ar/2742235",
+   "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
+   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
+   "img": "img/tile_coin.png",
+   "code": "200",
+   "code_now": "000",
+   "checked": "2026-12-13 08:50 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +1007,7 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -983,7 +1031,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1007,7 +1055,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1079,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1103,7 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1103,7 +1151,7 @@
    "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1127,7 +1175,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1199,7 @@
    "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1175,7 +1223,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1247,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1223,7 +1271,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1247,7 +1295,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1271,7 +1319,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1295,7 +1343,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1319,7 +1367,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1341,9 +1389,9 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
-   "code": "202",
+   "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1367,7 +1415,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1391,7 +1439,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1415,7 +1463,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1439,7 +1487,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1463,7 +1511,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   },
   {
@@ -1487,7 +1535,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-12 09:09 القاهرة",
+   "checked": "2026-12-13 15:15 القاهرة",
    "ok": 1
   }
  ]
