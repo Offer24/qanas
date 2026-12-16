@@ -2,19 +2,19 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-15 08:52 القاهرة",
- "generated_iso": "2026-12-15T08:52:24.836051",
+ "generated": "2026-12-16 09:10 القاهرة",
+ "generated_iso": "2026-12-16T09:10:07.092539",
  "counts": {
-  "items": 64,
+  "items": 66,
   "visible_sections": 17,
-  "verified": 64,
-  "total_in_archive": 64
+  "verified": 66,
+  "total_in_archive": 66
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 18
+   "count": 19
   },
   {
    "slug": "software",
@@ -74,7 +74,7 @@
   {
    "slug": "products",
    "name": "منتجات جديدة",
-   "count": 7
+   "count": 8
   },
   {
    "slug": "news",
@@ -99,6 +99,54 @@
  ],
  "items": [
   {
+   "id": "voicedesignv4",
+   "n": "Voice Design v4 من ElevenLabs",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "توليد أصوات بلهجات أدق · ElevenCreative",
+   "blurb": "نسخة جديدة من أداة تصميم الأصوات في ElevenLabs: بتوصف الصوت اللي في دماغك بالكلام، وهي بتحوّل الوصف لصوت جاهز على موديل Eleven v4. الشركة بتقول إن النتيجة أقرب للطبيعي من النسخة اللي قبلها، وبتفرّق أكتر في اللهجات المحلية (أسترالي مش «إنجليزي» وبس، ويوركشير بتفاصيلها)، وسمات زي الهمس أو اللثغة بتفضل ثابتة على الشخصية مع كل جملة جديدة. وفي صفحة الإعلان عيّنات صوت بلهجة عربية مصرية ولبنانية معمولة بالنسخة الجديدة.",
+   "url": "https://elevenlabs.io/blog/voice-design-v4",
+   "btn": "إعلان ElevenLabs الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "داخل ElevenCreative وElevenAPI · بحسب خطة الحساب",
+   "free": false,
+   "date": "16 ديسمبر 2026",
+   "iso": "2026-12-16",
+   "src": "https://elevenlabs.io/blog/voice-design-v4",
+   "srcn": "elevenlabs.io",
+   "imgc": "elevenlabs.io",
+   "img": "img/voice-design-v4.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-16 09:10 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "lgquadrgb",
+   "n": "LG Quad Color Micro RGB AI",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "تلفزيون 116 بوصة بأربعة ألوان ضوئية · قبل CES 2027",
+   "blurb": "LG كشفت قبل معرض CES 2027 عن تلفزيون 116 بوصة بموديل MRGB99: نظام إضاءة بيستخدم مصادر ضوء حمراء وخضراء وزرقاء وسماوية (RGBC) بترتيب كثيف جدا، مع فلتر ألوان رباعي مطابق، والهدف تقليل تداخل الألوان وزيادة نقاء اللون. الشاشة أخدت أول شهادة NCS لتلفزيون في العالم، وأول شهادة Color Crosstalk-Free، ومعاها معالج Alpha 11 AI Processor 27 المستمد من خبرة LG في الأوليد.",
+   "url": "https://www.lge.co.kr/story/newsroom/236265",
+   "btn": "صفحة أخبار LG الرسمية",
+   "kind": "بيان الشركة الرسمي",
+   "price": "السعر والتوفر لسه ما اتعلنوش",
+   "free": false,
+   "date": "16 ديسمبر 2026",
+   "iso": "2026-12-16",
+   "src": "https://www.lge.co.kr/story/newsroom/236265",
+   "srcn": "lge.co.kr",
+   "imgc": "lge.co.kr",
+   "img": "img/lg-quad-color.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-16 09:10 القاهرة",
+   "ok": 1
+  },
+  {
    "id": "skydive",
    "n": "Skydive من OpenAI",
    "cat": "ai",
@@ -119,7 +167,7 @@
    "img": "img/skydive.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +191,7 @@
    "img": "img/frostpunk-surge.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +215,7 @@
    "img": "img/terra-machina.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +239,7 @@
    "img": "img/softsync.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +263,7 @@
    "img": "img/ash-covenant.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +287,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +311,7 @@
    "img": "img/ion-corebreak.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +335,7 @@
    "img": "img/gpt63-astra.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -311,7 +359,31 @@
    "img": "img/clef2.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "yaberl3",
+   "n": "Yaber L3",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "بروجيكتور 1080p بإزاحة 30 درجة",
+   "blurb": "بروجيكتور منزلي بدقة 1080p أصلية وإضاءة تصل إلى 1200 لومن، بيقدر يعرض من زاوية جانبية حتى 30 درجة، وفيه نظام VIDAA للبث ومكبرا صوت JBL.",
+   "url": "https://www.yaber.com/products/yaber-l3-projector",
+   "btn": "صفحة المنتج الرسمية",
+   "kind": "صفحة الشركة الرسمية",
+   "price": "449 دولارا (بدل 499) · حسب صفحة الشركة",
+   "free": false,
+   "date": "10 ديسمبر 2026",
+   "iso": "2026-12-10",
+   "src": "https://www.yaber.com/products/yaber-l3-projector",
+   "srcn": "yaber.com",
+   "imgc": "yaber.com",
+   "img": "img/yaber-l3.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +407,7 @@
    "img": "img/search-live-visual.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +431,7 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +455,7 @@
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -407,31 +479,7 @@
    "img": "img/channels-7-5.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "yaberl3",
-   "n": "Yaber L3",
-   "cat": "products",
-   "sec": "products",
-   "catn": "منتجات جديدة",
-   "sub": "بروجيكتور 1080p بإزاحة 30 درجة",
-   "blurb": "بروجيكتور منزلي بدقة 1080p أصلية وإضاءة تصل إلى 1200 لومن، بيقدر يعرض من زاوية جانبية حتى 30 درجة، وفيه نظام VIDAA للبث ومكبرا صوت JBL.",
-   "url": "https://www.yaber.com/products/yaber-l3-projector",
-   "btn": "صفحة المنتج الرسمية",
-   "kind": "صفحة الشركة الرسمية",
-   "price": "449 دولارا (بدل 499) · حسب صفحة الشركة",
-   "free": false,
-   "date": "10 ديسمبر 2026",
-   "iso": "2026-12-10",
-   "src": "https://www.yaber.com/products/yaber-l3-projector",
-   "srcn": "yaber.com",
-   "imgc": "yaber.com",
-   "img": "img/yaber-l3.jpg",
-   "code": "200",
-   "code_now": "429",
-   "checked": "2026-12-15 08:49 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +503,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +527,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +551,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +575,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +599,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +623,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +647,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +671,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +695,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +719,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +743,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +767,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +791,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +815,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +839,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -815,7 +863,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -839,7 +887,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +911,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -887,7 +935,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -911,7 +959,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +983,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +1007,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -983,7 +1031,7 @@
    "img": "img/tile_coin.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1007,7 +1055,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1079,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1103,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1079,7 +1127,7 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1103,31 +1151,7 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "ozempicpill",
-   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
-   "cat": "medical",
-   "sec": "medical",
-   "catn": "اكتشافات طبية",
-   "sub": "سكري النوع الثاني · أمريكا",
-   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
-   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "btn": "البيان الصحفي لـ Novo Nordisk",
-   "kind": "بيان الشركة",
-   "price": "لا سعر معلن",
-   "free": false,
-   "date": "2 ديسمبر 2026",
-   "iso": "2026-12-02",
-   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "srcn": "Novo Nordisk عبر PR Newswire",
-   "imgc": "Novo Nordisk",
-   "img": "img/novo.jpg",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1175,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1175,7 +1199,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1223,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1223,6 +1247,30 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
+   "checked": "2026-12-16 09:10 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "ozempicpill",
+   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "سكري النوع الثاني · أمريكا",
+   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
+   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "btn": "البيان الصحفي لـ Novo Nordisk",
+   "kind": "بيان الشركة",
+   "price": "لا سعر معلن",
+   "free": false,
+   "date": "2 ديسمبر 2026",
+   "iso": "2026-12-02",
+   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "srcn": "Novo Nordisk عبر PR Newswire",
+   "imgc": "Novo Nordisk",
+   "img": "img/novo.jpg",
+   "code": "200",
+   "code_now": "403",
    "checked": "2026-12-15 08:52 القاهرة",
    "ok": 1
   },
@@ -1247,7 +1295,7 @@
    "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1271,7 +1319,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1295,7 +1343,7 @@
    "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1319,7 +1367,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1343,7 +1391,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1367,7 +1415,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1391,7 +1439,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1415,7 +1463,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1439,7 +1487,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1463,7 +1511,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1487,7 +1535,7 @@
    "img": "img/jb.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1511,7 +1559,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1535,7 +1583,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1559,7 +1607,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1583,7 +1631,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1607,7 +1655,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   },
   {
@@ -1631,7 +1679,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-16 09:10 القاهرة",
    "ok": 1
   }
  ]
