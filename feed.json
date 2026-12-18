@@ -2,19 +2,19 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-17 08:53 القاهرة",
- "generated_iso": "2026-12-17T08:53:15.555704",
+ "generated": "2026-12-18 08:58 القاهرة",
+ "generated_iso": "2026-12-18T08:58:13.434864",
  "counts": {
-  "items": 68,
+  "items": 70,
   "visible_sections": 17,
-  "verified": 68,
-  "total_in_archive": 68
+  "verified": 70,
+  "total_in_archive": 70
  },
  "sections": [
   {
    "slug": "ai",
    "name": "أدوات الذكاء الاصطناعي",
-   "count": 20
+   "count": 21
   },
   {
    "slug": "software",
@@ -74,7 +74,7 @@
   {
    "slug": "products",
    "name": "منتجات جديدة",
-   "count": 9
+   "count": 10
   },
   {
    "slug": "news",
@@ -99,6 +99,54 @@
  ],
  "items": [
   {
+   "id": "manusslides",
+   "n": "تعديل شرائح Manus بعد توليدها",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "شرائح Nano Banana Pro بقت قابلة للتعديل",
+   "blurb": "قبل كده كل شريحة في Manus كانت صورة كاملة، فأي غلطة إملائية أو تعديل في التخطيط كان معناه إعادة توليد الشريحة كلها. دلوقتي بقى تقدر تختار أي شريحة وتعدّل النص برسم بيماشي تصميمها الأصلي، أو تأشّر على عنصر بصري معيّن وتغيّره لوحده، من غير ما تعيد توليد الشريحة. فيه كمان خيار تعديل بالذكاء الاصطناعي جنب التعديل اليدوي، وزرار Save وApply قبل ما التغيير يثبت.",
+   "url": "https://manus.im/blog/edit-slides-created-on-manus-with-nano-banana-pro",
+   "btn": "إعلان Manus الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "داخل Manus · بحسب خطة الحساب",
+   "free": false,
+   "date": "18 ديسمبر 2026",
+   "iso": "2026-12-18",
+   "src": "https://manus.im/blog/edit-slides-created-on-manus-with-nano-banana-pro",
+   "srcn": "manus.im",
+   "imgc": "manus.im",
+   "img": "img/manus-slide-edit.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-18 08:58 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "asuspgc",
+   "n": "ASUS ExpertGuardian بتشفير ما بعد الكم",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "تشفير PQC في جذر الثقة العتادي · حواسيب الشركات",
+   "blurb": "ASUS بتحط تشفير ما بعد الكمية (PQC) جوه جذر الثقة العتادي في حواسيب ExpertBook التجارية: وحدة أمان في المعالج بتستخدم معيار التوقيع اللي اختارته NIST والموجّه لـCNSA 2.0، عشان تحديثات الفيرموير تفضل محمية حتى بعد ما الكمبيوترات الكمية تبقى قادرة على كسر التشفير الحالي. الشركة بتقول إن الميزة موجودة في موديلات مختارة من 2026 وهتوسّعها لأغلب حواسيب 2027 التجارية.",
+   "url": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
+   "btn": "بيان ASUS الرسمي",
+   "kind": "بيان الشركة الرسمي",
+   "price": "مدمج في حواسيب ExpertBook التجارية · مفيش سعر منفصل",
+   "free": false,
+   "date": "18 ديسمبر 2026",
+   "iso": "2026-12-18",
+   "src": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
+   "srcn": "press.asus.com",
+   "imgc": "press.asus.com",
+   "img": "img/asus-expertguardian-pqc.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-18 08:58 القاهرة",
+   "ok": 1
+  },
+  {
    "id": "northcode",
    "n": "North Code من Cohere",
    "cat": "ai",
@@ -119,7 +167,7 @@
    "img": "img/cohere-north-code.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +191,7 @@
    "img": "img/viture-luma-cyber.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +215,7 @@
    "img": "img/voice-design-v4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +239,7 @@
    "img": "img/lg-quad-color.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +263,7 @@
    "img": "img/skydive.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +287,7 @@
    "img": "img/frostpunk-surge.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +311,7 @@
    "img": "img/terra-machina.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +335,7 @@
    "img": "img/softsync.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -311,7 +359,7 @@
    "img": "img/ash-covenant.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +383,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +407,7 @@
    "img": "img/ion-corebreak.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +431,7 @@
    "img": "img/gpt63-astra.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -407,7 +455,7 @@
    "img": "img/clef2.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -431,7 +479,7 @@
    "img": "img/yaber-l3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +503,7 @@
    "img": "img/search-live-visual.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +527,7 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +551,7 @@
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +575,7 @@
    "img": "img/channels-7-5.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +599,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +623,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +647,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +671,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +695,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +719,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +743,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +767,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +791,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +815,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +839,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -815,7 +863,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -839,7 +887,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +911,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -887,7 +935,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -911,7 +959,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +983,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +1007,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -983,7 +1031,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1007,7 +1055,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1079,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1103,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1079,7 +1127,7 @@
    "img": "img/tile_coin.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1103,7 +1151,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1127,7 +1175,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1199,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1175,7 +1223,7 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1247,31 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "ozempicpill",
+   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "سكري النوع الثاني · أمريكا",
+   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
+   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "btn": "البيان الصحفي لـ Novo Nordisk",
+   "kind": "بيان الشركة",
+   "price": "لا سعر معلن",
+   "free": false,
+   "date": "2 ديسمبر 2026",
+   "iso": "2026-12-02",
+   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "srcn": "Novo Nordisk عبر PR Newswire",
+   "imgc": "Novo Nordisk",
+   "img": "img/novo.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1223,7 +1295,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1247,7 +1319,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1271,7 +1343,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1295,31 +1367,7 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "ozempicpill",
-   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
-   "cat": "medical",
-   "sec": "medical",
-   "catn": "اكتشافات طبية",
-   "sub": "سكري النوع الثاني · أمريكا",
-   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
-   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "btn": "البيان الصحفي لـ Novo Nordisk",
-   "kind": "بيان الشركة",
-   "price": "لا سعر معلن",
-   "free": false,
-   "date": "2 ديسمبر 2026",
-   "iso": "2026-12-02",
-   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "srcn": "Novo Nordisk عبر PR Newswire",
-   "imgc": "Novo Nordisk",
-   "img": "img/novo.jpg",
-   "code": "200",
-   "code_now": "403",
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1343,7 +1391,7 @@
    "img": "img/tile_software.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1367,7 +1415,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1391,7 +1439,7 @@
    "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1415,7 +1463,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1439,7 +1487,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1463,7 +1511,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1487,7 +1535,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1511,7 +1559,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1535,7 +1583,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1559,7 +1607,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1581,9 +1629,9 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
-   "code": "200",
+   "code": "202",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1607,7 +1655,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1631,7 +1679,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1655,7 +1703,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1679,7 +1727,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1703,7 +1751,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
   {
@@ -1727,7 +1775,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   }
  ]

@@ -26,10 +26,10 @@
    "imgc": "hexby.ai",
    "img": "img/hexby.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "obvious": {
    "id": "obvious",
@@ -57,10 +57,10 @@
    "imgc": "obvious.ai",
    "img": "img/obvious.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "dow4": {
    "id": "dow4",
@@ -88,10 +88,10 @@
    "imgc": "walk-through.games",
    "img": "img/dow4.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "park": {
    "id": "park",
@@ -119,10 +119,10 @@
    "imgc": "walk-through.games",
    "img": "img/cities.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "rayman": {
    "id": "rayman",
@@ -150,10 +150,10 @@
    "imgc": "walk-through.games",
    "img": "img/rayman.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "aroti": {
    "id": "aroti",
@@ -181,10 +181,10 @@
    "imgc": "globenewswire",
    "img": "img/aroti.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "drtulu": {
    "id": "drtulu",
@@ -212,10 +212,10 @@
    "imgc": "allenai.org",
    "img": "img/allenai.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "prism": {
    "id": "prism",
@@ -243,10 +243,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_software.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "docker": {
    "id": "docker",
@@ -274,10 +274,10 @@
    "imgc": "docker.com",
    "img": "img/docker.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "air": {
    "id": "air",
@@ -304,11 +304,11 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
-   "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "code": "202",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "glasses": {
    "id": "glasses",
@@ -336,10 +336,10 @@
    "imgc": "Google Play",
    "img": "img/glasses.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "taeyeon": {
    "id": "taeyeon",
@@ -367,10 +367,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "msfood": {
    "id": "msfood",
@@ -398,10 +398,10 @@
    "imgc": "الفطيم",
    "img": "img/msfood.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "chatgptforce": {
    "id": "chatgptforce",
@@ -429,10 +429,10 @@
    "imgc": "Salesforce",
    "img": "img/sf.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ha202612": {
    "id": "ha202612",
@@ -460,10 +460,10 @@
    "imgc": "home-assistant.io",
    "img": "img/ha.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "opera143": {
    "id": "opera143",
@@ -491,10 +491,10 @@
    "imgc": "Opera",
    "img": "img/opera.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ozempicpill": {
    "id": "ozempicpill",
@@ -522,10 +522,10 @@
    "imgc": "Novo Nordisk",
    "img": "img/novo.jpg",
    "code": "200",
-   "checked": "2026-12-15 08:52 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "hawdi": {
    "id": "hawdi",
@@ -553,10 +553,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "purplegold": {
    "id": "purplegold",
@@ -584,10 +584,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_coin.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "onjeddah": {
    "id": "onjeddah",
@@ -615,10 +615,10 @@
    "imgc": "On (بيان الافتتاح)",
    "img": "img/onjeddah.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ideaboxhands": {
    "id": "ideaboxhands",
@@ -646,10 +646,10 @@
    "imgc": "CapCut",
    "img": "img/capcut_ideas.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "habba": {
    "id": "habba",
@@ -677,11 +677,11 @@
    "imgc": "مكتبات الشروق",
    "img": "img/habba.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "fit": "contain",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "pillowfort": {
    "id": "pillowfort",
@@ -709,10 +709,10 @@
    "imgc": "Google",
    "img": "img/pillowfort.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "medgemma2": {
    "id": "medgemma2",
@@ -740,10 +740,10 @@
    "imgc": "Google Research",
    "img": "img/medgemma2.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "velexbru": {
    "id": "velexbru",
@@ -771,10 +771,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_medical.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "qwen4": {
    "id": "qwen4",
@@ -802,10 +802,10 @@
    "imgc": "Hugging Face",
    "img": "img/qwen4.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "eletrex": {
    "id": "eletrex",
@@ -833,10 +833,10 @@
    "imgc": "Lotus Cars",
    "img": "img/eletrex.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "minimaxm4": {
    "id": "minimaxm4",
@@ -864,10 +864,10 @@
    "imgc": "minimax.io",
    "img": "img/minimaxm4.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "amazonergo": {
    "id": "amazonergo",
@@ -895,10 +895,10 @@
    "imgc": "aboutamazon.com",
    "img": "img/ergo.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "avancier": {
    "id": "avancier",
@@ -926,10 +926,10 @@
    "imgc": "Honda Thailand",
    "img": "img/avancier.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "specs": {
    "id": "specs",
@@ -957,10 +957,10 @@
    "imgc": "Snap Inc.",
    "img": "img/specs.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "notionnotetaker": {
    "id": "notionnotetaker",
@@ -988,10 +988,10 @@
    "imgc": "notion.com",
    "img": "img/notion-meetings.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "rocmarci2": {
    "id": "rocmarci2",
@@ -1019,10 +1019,10 @@
    "imgc": "صورة رمزية من قناص الجديد: غلاف الألبوم الرسمي فيه صورة طفل. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "kimon": {
    "id": "kimon",
@@ -1050,10 +1050,10 @@
    "imgc": "MediaVerse Labs",
    "img": "img/kimon.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ekitna": {
    "id": "ekitna",
@@ -1081,10 +1081,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_medical.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "gazyva": {
    "id": "gazyva",
@@ -1112,10 +1112,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة للدواء. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_medical.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "gomosdi": {
    "id": "gomosdi",
@@ -1143,10 +1143,10 @@
    "imgc": "Alvotech",
    "img": "img/alvotech.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "qai16700": {
    "id": "qai16700",
@@ -1174,10 +1174,10 @@
    "imgc": "QNAP",
    "img": "img/qnap.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "android18": {
    "id": "android18",
@@ -1205,10 +1205,10 @@
    "imgc": "Google",
    "img": "img/android18.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "innova": {
    "id": "innova",
@@ -1236,10 +1236,10 @@
    "imgc": "صورة رمزية من قناص الجديد: صورة البيان فيها مسؤولون. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_cars.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "otsuka": {
    "id": "otsuka",
@@ -1267,10 +1267,10 @@
    "imgc": "Otsuka (شعار الشركة من صفحتها الرسمية)",
    "img": "img/otsuka.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "jswcombat": {
    "id": "jswcombat",
@@ -1298,10 +1298,10 @@
    "imgc": "JSW Motors (صورة السيارة من البيان الرسمي، بلا أشخاص)",
    "img": "img/jsw.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "alconlens": {
    "id": "alconlens",
@@ -1329,10 +1329,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية للمنتج. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_lens.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "gunseschaton": {
    "id": "gunseschaton",
@@ -1360,10 +1360,10 @@
    "imgc": "Eschatology Entertainment (لقطة من صفحة Steam الرسمية)",
    "img": "img/guns.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ling32": {
    "id": "ling32",
@@ -1391,10 +1391,10 @@
    "imgc": "inclusionAI على Hugging Face",
    "img": "img/ling.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "nanobanana3": {
    "id": "nanobanana3",
@@ -1422,10 +1422,10 @@
    "imgc": "blog.google",
    "img": "img/nb3.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "earnote": {
    "id": "earnote",
@@ -1453,10 +1453,10 @@
    "imgc": "nothing.tech",
    "img": "img/earnote.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "winterwhiskers": {
    "id": "winterwhiskers",
@@ -1484,10 +1484,10 @@
    "imgc": "store.steampowered.com",
    "img": "img/winter.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "stiluxe": {
    "id": "stiluxe",
@@ -1515,10 +1515,10 @@
    "imgc": "قناص الجديد: البيان الرسمي بلا صورة سيارة منفردة والصور المنشورة فيها أشخاص، بطاقة رمزية ومراجعة 19 ديسمبر 2026",
    "img": "img/tile_cars.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "langsmithagents": {
    "id": "langsmithagents",
@@ -1546,10 +1546,10 @@
    "imgc": "langchain.com",
    "img": "img/langsmith-agents.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "oppofindx10au": {
    "id": "oppofindx10au",
@@ -1577,10 +1577,10 @@
    "imgc": "newsroom.kddi.com",
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "geminotranscribe1": {
    "id": "geminotranscribe1",
@@ -1608,10 +1608,10 @@
    "imgc": "blog.google",
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "searchlivevisual": {
    "id": "searchlivevisual",
@@ -1639,10 +1639,10 @@
    "imgc": "blog.google",
    "img": "img/search-live-visual.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "channels75": {
    "id": "channels75",
@@ -1670,10 +1670,10 @@
    "imgc": "getchannels.com",
    "img": "img/channels-7-5.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "yaberl3": {
    "id": "yaberl3",
@@ -1701,10 +1701,10 @@
    "imgc": "yaber.com",
    "img": "img/yaber-l3.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "gpt63astra": {
    "id": "gpt63astra",
@@ -1732,10 +1732,10 @@
    "imgc": "openai.com",
    "img": "img/gpt63-astra.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "clef2": {
    "id": "clef2",
@@ -1763,10 +1763,10 @@
    "imgc": "developers.cloudflare.com",
    "img": "img/clef2.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ioncorebreak": {
    "id": "ioncorebreak",
@@ -1794,10 +1794,10 @@
    "imgc": "store.steampowered.com",
    "img": "img/ion-corebreak.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "ashcovenant": {
    "id": "ashcovenant",
@@ -1825,10 +1825,10 @@
    "imgc": "store.steampowered.com",
    "img": "img/ash-covenant.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "namirarohi": {
    "id": "namirarohi",
@@ -1856,10 +1856,10 @@
    "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
    "img": "img/tile_music.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "terramachina": {
    "id": "terramachina",
@@ -1887,10 +1887,10 @@
    "imgc": "store.steampowered.com",
    "img": "img/terra-machina.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "softsync": {
    "id": "softsync",
@@ -1918,10 +1918,10 @@
    "imgc": "softsync.ai",
    "img": "img/softsync.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "skydive": {
    "id": "skydive",
@@ -1949,10 +1949,10 @@
    "imgc": "openai.com",
    "img": "img/skydive.png",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "frostpunksurge": {
    "id": "frostpunksurge",
@@ -1980,10 +1980,10 @@
    "imgc": "store.steampowered.com",
    "img": "img/frostpunk-surge.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "voicedesignv4": {
    "id": "voicedesignv4",
@@ -2011,10 +2011,10 @@
    "imgc": "elevenlabs.io",
    "img": "img/voice-design-v4.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "lgquadrgb": {
    "id": "lgquadrgb",
@@ -2042,10 +2042,10 @@
    "imgc": "lge.co.kr",
    "img": "img/lg-quad-color.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "northcode": {
    "id": "northcode",
@@ -2073,10 +2073,10 @@
    "imgc": "cohere.com",
    "img": "img/cohere-north-code.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   "lumarcyber": {
    "id": "lumarcyber",
@@ -2104,12 +2104,74 @@
    "imgc": "shop.viture.com",
    "img": "img/viture-luma-cyber.jpg",
    "code": "200",
-   "checked": "2026-12-17 08:53 القاهرة",
+   "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
+  },
+  "manusslides": {
+   "id": "manusslides",
+   "n": "تعديل شرائح Manus بعد توليدها",
+   "cat": "ai",
+   "sec": "ai",
+   "catn": "أدوات الذكاء الاصطناعي",
+   "sub": "شرائح Nano Banana Pro بقت قابلة للتعديل",
+   "blurb": "قبل كده كل شريحة في Manus كانت صورة كاملة، فأي غلطة إملائية أو تعديل في التخطيط كان معناه إعادة توليد الشريحة كلها. دلوقتي بقى تقدر تختار أي شريحة وتعدّل النص برسم بيماشي تصميمها الأصلي، أو تأشّر على عنصر بصري معيّن وتغيّره لوحده، من غير ما تعيد توليد الشريحة. فيه كمان خيار تعديل بالذكاء الاصطناعي جنب التعديل اليدوي، وزرار Save وApply قبل ما التغيير يثبت.",
+   "url": "https://manus.im/blog/edit-slides-created-on-manus-with-nano-banana-pro",
+   "btn": "إعلان Manus الرسمي",
+   "kind": "مدونة الشركة الرسمية",
+   "price": "داخل Manus · بحسب خطة الحساب",
+   "free": false,
+   "steps": [
+    "افتح الشرائح المولّدة بـNano Banana Pro في Manus",
+    "اختار الشريحة وعدّل النص أو العنصر",
+    "راجع الفرق واستخدم Apply قبل الحفظ"
+   ],
+   "verdict": "التعديل بيشتغل على الشرائح اللي اتولدت بـNano Banana Pro؛ الشرائح القديمة بموديلات تانية مش مضمونة. ولسه دي أداة عرض سريع مش برنامج تصميم، فالتغييرات الكبيرة في التخطيط لسه أسهل إنك تعيد توليد الشريحة.",
+   "date": "18 ديسمبر 2026",
+   "iso": "2026-12-18",
+   "src": "https://manus.im/blog/edit-slides-created-on-manus-with-nano-banana-pro",
+   "srcn": "manus.im",
+   "imgc": "manus.im",
+   "img": "img/manus-slide-edit.jpg",
+   "code": "200",
+   "checked": "2026-12-18 08:58 القاهرة",
+   "ok": 1,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  "asuspgc": {
+   "id": "asuspgc",
+   "n": "ASUS ExpertGuardian بتشفير ما بعد الكم",
+   "cat": "products",
+   "sec": "products",
+   "catn": "منتجات جديدة",
+   "sub": "تشفير PQC في جذر الثقة العتادي · حواسيب الشركات",
+   "blurb": "ASUS بتحط تشفير ما بعد الكمية (PQC) جوه جذر الثقة العتادي في حواسيب ExpertBook التجارية: وحدة أمان في المعالج بتستخدم معيار التوقيع اللي اختارته NIST والموجّه لـCNSA 2.0، عشان تحديثات الفيرموير تفضل محمية حتى بعد ما الكمبيوترات الكمية تبقى قادرة على كسر التشفير الحالي. الشركة بتقول إن الميزة موجودة في موديلات مختارة من 2026 وهتوسّعها لأغلب حواسيب 2027 التجارية.",
+   "url": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
+   "btn": "بيان ASUS الرسمي",
+   "kind": "بيان الشركة الرسمي",
+   "price": "مدمج في حواسيب ExpertBook التجارية · مفيش سعر منفصل",
+   "free": false,
+   "steps": [
+    "اقرأ بيان ASUS الرسمي",
+    "اتأكد إن الموديل اللي بتشتريه من موديلات 2026/2027 المدعومة",
+    "اسأل الوكيل عن خطة الترقية للأسطول الحالي"
+   ],
+   "verdict": "دي ميزة أمان للشركات مش حاجة بتشوفها في الاستخدام اليومي، وفايدتها الحقيقية بتبان وقت الترحيل لمعايير 2030. الأرقام والمواعيد من ASUS نفسها، ومفيش قياس مستقل لسرعة التشفير الجديد على الأجهزة دي لحد الآن.",
+   "date": "18 ديسمبر 2026",
+   "iso": "2026-12-18",
+   "src": "https://press.asus.com/news/press-releases/asus-expertguardian-post-quantum-cryptography-pqc-commercial-pcs/",
+   "srcn": "press.asus.com",
+   "imgc": "press.asus.com",
+   "img": "img/asus-expertguardian-pqc.jpg",
+   "code": "200",
+   "checked": "2026-12-18 08:58 القاهرة",
+   "ok": 1,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   }
  },
- "updated": "2026-12-17 08:53 القاهرة",
- "updated_iso": "2026-12-17"
+ "updated": "2026-12-18 08:58 القاهرة",
+ "updated_iso": "2026-12-18"
 }
