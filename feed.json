@@ -2,13 +2,13 @@
  "schema": 2,
  "site": "قناص الجديد",
  "base": "https://offer24.github.io/qanas/",
- "generated": "2026-12-18 08:58 القاهرة",
- "generated_iso": "2026-12-18T08:58:13.434864",
+ "generated": "2026-12-19 09:18 القاهرة",
+ "generated_iso": "2026-12-19T09:18:14.345453",
  "counts": {
-  "items": 70,
+  "items": 68,
   "visible_sections": 17,
-  "verified": 70,
-  "total_in_archive": 70
+  "verified": 68,
+  "total_in_archive": 72
  },
  "sections": [
   {
@@ -24,22 +24,22 @@
   {
    "slug": "apps",
    "name": "تطبيقات الجوال",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "games",
    "name": "الألعاب",
-   "count": 10
+   "count": 11
   },
   {
    "slug": "armusic",
    "name": "أغاني عربية",
-   "count": 2
+   "count": 1
   },
   {
    "slug": "music",
    "name": "أغاني أجنبية",
-   "count": 2
+   "count": 1
   },
   {
    "slug": "books",
@@ -49,7 +49,7 @@
   {
    "slug": "medical",
    "name": "اكتشافات طبية",
-   "count": 6
+   "count": 5
   },
   {
    "slug": "cars",
@@ -79,7 +79,7 @@
   {
    "slug": "news",
    "name": "ترندات أخبار",
-   "count": 2
+   "count": 1
   },
   {
    "slug": "prices-gold",
@@ -98,6 +98,30 @@
   }
  ],
  "items": [
+  {
+   "id": "vesper",
+   "n": "Vesper: ريموت مجاني للماك من الآيفون",
+   "cat": "apps",
+   "sec": "apps",
+   "catn": "تطبيقات الجوال",
+   "sub": "ريموت سطح مكتب · ماك ← آيفون",
+   "blurb": "تطبيق مجاني بيفتح لك شاشة الماك من الآيفون أو الآيباد، وتشغّل منه Claude Code أو Codex وتجاوب على أسئلته من الموبايل. مفيش حساب ولا سيرفر في النص: الآيفون بيكلم الماك مباشرة والاتصال مشفّر، على شبكة البيت أو عبر Tailscale بتاعك. الجلسات بتفضل شغالة على الماك، فلو الشبكة قطعت أو قفلت التطبيق بترجع تلاقيها زي ما هي، وتقدر تفتح قفل الماك بـFace ID.",
+   "url": "https://www.synscribe.com/remote",
+   "btn": "صفحة التطبيق الرسمية",
+   "kind": "موقع المطوّر الرسمي",
+   "price": "مجاني · مفيش اشتراك",
+   "free": true,
+   "date": "19 ديسمبر 2026",
+   "iso": "2026-12-19",
+   "src": "https://apps.apple.com/us/app/vesper-remote-for-mac/id6841392694",
+   "srcn": "App Store + synscribe.com",
+   "imgc": "synscribe.com",
+   "img": "img/vesper-remote.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-19 09:18 القاهرة",
+   "ok": 1
+  },
   {
    "id": "manusslides",
    "n": "تعديل شرائح Manus بعد توليدها",
@@ -119,7 +143,31 @@
    "img": "img/manus-slide-edit.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "beatspan",
+   "n": "Beatspan: لعبة إيقاع بتتعزف من نوتة الدرامز",
+   "cat": "games",
+   "sec": "games",
+   "catn": "الألعاب",
+   "sub": "لعبة إيقاع · نوتة درامز حقيقية",
+   "blurb": "لعبة إيقاع على Steam بتتعزف من نوتة درامز حقيقية: بتبدأ من نوتات السنير وتوصل لتوزيع كامل على 42 عالم، ومعاها وضع Survival و66 جروف. فيها 10 أغاني جاهزة أو استورد أغانيك، وبتشتغل بطقم درامز MIDI على USB أو بالكيبورد. صدرت 18 ديسمبر بـ19.99 دولار على ويندوز وماك، والواجهة إنجليزي بس.",
+   "url": "https://store.steampowered.com/app/5220810/",
+   "btn": "صفحة اللعبة على Steam",
+   "kind": "متجر رسمي",
+   "price": "19.99$ على Steam",
+   "free": false,
+   "date": "18 ديسمبر 2026",
+   "iso": "2026-12-18",
+   "src": "https://store.steampowered.com/app/5220810/",
+   "srcn": "store.steampowered.com",
+   "imgc": "store.steampowered.com",
+   "img": "img/beatspan.jpg",
+   "code": "200",
+   "code_now": null,
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -143,7 +191,7 @@
    "img": "img/asus-expertguardian-pqc.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -167,7 +215,7 @@
    "img": "img/cohere-north-code.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -191,7 +239,7 @@
    "img": "img/viture-luma-cyber.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -215,7 +263,7 @@
    "img": "img/voice-design-v4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -239,7 +287,7 @@
    "img": "img/lg-quad-color.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -263,7 +311,7 @@
    "img": "img/skydive.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -287,7 +335,7 @@
    "img": "img/frostpunk-surge.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -311,7 +359,7 @@
    "img": "img/terra-machina.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -335,7 +383,7 @@
    "img": "img/softsync.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -359,7 +407,7 @@
    "img": "img/ash-covenant.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -383,7 +431,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -407,7 +455,7 @@
    "img": "img/ion-corebreak.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -431,7 +479,7 @@
    "img": "img/gpt63-astra.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -455,7 +503,7 @@
    "img": "img/clef2.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -479,7 +527,7 @@
    "img": "img/yaber-l3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -503,7 +551,7 @@
    "img": "img/search-live-visual.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -527,7 +575,7 @@
    "img": "img/oppo-findx10-au.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -551,7 +599,7 @@
    "img": "img/gemini-transcribe-1.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -575,7 +623,7 @@
    "img": "img/channels-7-5.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -599,7 +647,7 @@
    "img": "img/winter.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -623,7 +671,7 @@
    "img": "img/langsmith-agents.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -647,7 +695,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -671,7 +719,7 @@
    "img": "img/otsuka.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -695,7 +743,7 @@
    "img": "img/nb3.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -719,7 +767,7 @@
    "img": "img/qnap.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -743,7 +791,7 @@
    "img": "img/ling.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -767,7 +815,7 @@
    "img": "img/jsw.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -791,7 +839,7 @@
    "img": "img/guns.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -815,7 +863,7 @@
    "img": "img/earnote.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -839,7 +887,7 @@
    "img": "img/tile_lens.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -863,7 +911,7 @@
    "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -887,31 +935,7 @@
    "img": "img/kimon.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "velexbru",
-   "n": "Velexbru: أول موافقة أمريكية لدواء خاص بلمفومة المخ",
-   "cat": "medical",
-   "sec": "medical",
-   "catn": "اكتشافات طبية",
-   "sub": "موافقة FDA · سرطان نادر",
-   "blurb": "وافقت FDA على Velexbru (tirabrutinib) لعلاج لمفومة الجهاز العصبي المركزي الأولية عند البالغين الذين تلقوا علاجا سابقا، وهو أول مثبط BTK معتمد في أمريكا لهذا المرض. وحسب بيان FDA كانت نسبة الاستجابة 68% والاستجابة الكاملة 45% في دراسة PROSPECT من 47 مريضا، ومدة الاستجابة 9.3 شهرا. الدواء معتمد في اليابان منذ 2020.",
-   "url": "https://www.ono-pharma.com/en/news/20261204.html",
-   "btn": "البيان الرسمي من أونو وديشيفيرا",
-   "kind": "بيان الشركة",
-   "price": "لا سعر معلن",
-   "free": false,
-   "date": "4 ديسمبر 2026",
-   "iso": "2026-12-04",
-   "src": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-   "srcn": "fda.gov (بيان FDA) + ono-pharma.com",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_medical.png",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -935,7 +959,7 @@
    "img": "img/qwen4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -959,7 +983,7 @@
    "img": "img/minimaxm4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -983,7 +1007,7 @@
    "img": "img/capcut_ideas.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1007,7 +1031,7 @@
    "img": "img/alvotech.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1031,7 +1055,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1055,7 +1079,7 @@
    "img": "img/android18.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1079,7 +1103,7 @@
    "img": "img/specs.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1103,31 +1127,7 @@
    "img": "img/rayman.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "purplegold",
-   "n": "جنيه سعودي من الذهب البنفسجي",
-   "cat": "news",
-   "sec": "news",
-   "catn": "ترندات أخبار",
-   "sub": "عملة تذكارية · السعودية",
-   "blurb": "اعتمد الملك سلمان إصدار البنك المركزي السعودي «ساما» لجنيه عربي سعودي من الذهب البنفسجي النادر، وجنيه من الذهب الأصفر، وورقة بوليمر فئة 300 ريال، بمناسبة 300 عام على تأسيس الدولة السعودية. سُك في الدرعية عام 1448هـ، ووكالة الأنباء السعودية تصفه بأنه الأول من نوعه عالميا.",
-   "url": "https://www.sama.gov.sa/ar-sa/Currency/Pages/pg.aspx",
-   "btn": "صفحة الإصدار على موقع البنك المركزي",
-   "kind": "البنك المركزي السعودي",
-   "price": "لا سعر بيع معلن في المصادر الرسمية",
-   "free": false,
-   "date": "3 ديسمبر 2026",
-   "iso": "2026-12-03",
-   "src": "https://www.spa.gov.sa/ar/2742235",
-   "srcn": "spa.gov.sa (وكالة الأنباء السعودية)",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_coin.png",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1151,7 +1151,7 @@
    "img": "img/pillowfort.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1175,7 +1175,7 @@
    "img": "img/medgemma2.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1199,7 +1199,7 @@
    "img": "img/dow4.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1223,7 +1223,7 @@
    "img": "img/sf.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1247,31 +1247,7 @@
    "img": "img/cities.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "ozempicpill",
-   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
-   "cat": "medical",
-   "sec": "medical",
-   "catn": "اكتشافات طبية",
-   "sub": "سكري النوع الثاني · أمريكا",
-   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
-   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "btn": "البيان الصحفي لـ Novo Nordisk",
-   "kind": "بيان الشركة",
-   "price": "لا سعر معلن",
-   "free": false,
-   "date": "2 ديسمبر 2026",
-   "iso": "2026-12-02",
-   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
-   "srcn": "Novo Nordisk عبر PR Newswire",
-   "imgc": "Novo Nordisk",
-   "img": "img/novo.jpg",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1295,31 +1271,7 @@
    "img": "img/opera.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "hawdi",
-   "n": "ناصيف زيتون: هودي عيون",
-   "cat": "armusic",
-   "sec": "armusic",
-   "catn": "أغاني عربية",
-   "sub": "أغنية · لهجة لبنانية",
-   "blurb": "أغنية رومانسية باللهجة اللبنانية، صوّرها ناصيف في بيروت بدور رسّام يقع في إعجاب من يرسمها. إنتاج T-Start وكلمات وألحان نبيل خوري، وهي الأغنية التاسعة من ألبوم «منّي أنا».",
-   "url": "https://www.youtube.com/watch?v=8N-ggF6RVLs",
-   "btn": "شاهد الكليب على قناة ناصيف زيتون",
-   "kind": "قناة الفنان الرسمية",
-   "price": "بث مجاني على يوتيوب",
-   "free": true,
-   "date": "2 ديسمبر 2026",
-   "iso": "2026-12-02",
-   "src": "https://www.aljadeed.tv/entertainment/%D9%81%D9%86/597874/%D9%86%D8%A7%D8%B5%D9%8A%D9%81-%D8%B2%D9%8A%D8%AA%D9%88%D9%86-%D9%8A%D8%B7%D9%84%D9%82-%D9%87%D9%88%D8%AF%D9%8A-%D8%B9%D9%8A%D9%88%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%B1%D9%88%D9%85%D8%A7%D9%86%D8%B3%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9/ar",
-   "srcn": "aljadeed.tv",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_music.png",
-   "code": "200",
-   "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1343,7 +1295,7 @@
    "img": "img/ha.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1367,6 +1319,30 @@
    "img": "img/eletrex.jpg",
    "code": "200",
    "code_now": null,
+   "checked": "2026-12-19 09:18 القاهرة",
+   "ok": 1
+  },
+  {
+   "id": "ozempicpill",
+   "n": "حبة Ozempic بجرعة 25 ملغ: موافقة FDA",
+   "cat": "medical",
+   "sec": "medical",
+   "catn": "اكتشافات طبية",
+   "sub": "سكري النوع الثاني · أمريكا",
+   "blurb": "وافقت FDA على جرعة أعلى (25 ملغ) من حبة Ozempic لمرضى السكري من النوع الثاني. وحسب بيان الشركة خفضت الهيموغلوبين السكري 1.9 نقطة والوزن 7 كجم، وتتوقع Novo إطلاقها في يناير 2027.",
+   "url": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "btn": "البيان الصحفي لـ Novo Nordisk",
+   "kind": "بيان الشركة",
+   "price": "لا سعر معلن",
+   "free": false,
+   "date": "2 ديسمبر 2026",
+   "iso": "2026-12-02",
+   "src": "https://www.prnewswire.com/news-releases/novos-ozempic-pill-the-only-glp-1-peptide-pill-for-adults-with-type-2-diabetes-now-fda-approved-in-higher-25-mg-dose-302956036.html",
+   "srcn": "Novo Nordisk عبر PR Newswire",
+   "imgc": "Novo Nordisk",
+   "img": "img/novo.jpg",
+   "code": "200",
+   "code_now": "403",
    "checked": "2026-12-18 08:58 القاهرة",
    "ok": 1
   },
@@ -1387,11 +1363,11 @@
    "iso": "2026-12-01",
    "src": "https://prismlauncher.org/news/release-12.0.0/",
    "srcn": "prismlauncher.org",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_software.png",
+   "imgc": "prismlauncher.org (لقطة من الموقع الرسمي)",
+   "img": "img/prism-mod-update.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1415,7 +1391,7 @@
    "img": "img/obvious.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1439,7 +1415,7 @@
    "img": "img/notion-meetings.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1463,7 +1439,7 @@
    "img": "img/msfood.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1487,7 +1463,7 @@
    "img": "img/hexby.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1511,7 +1487,7 @@
    "img": "img/glasses.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1535,7 +1511,7 @@
    "img": "img/allenai.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1559,7 +1535,7 @@
    "img": "img/docker.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1583,7 +1559,7 @@
    "img": "img/avancier.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1607,7 +1583,7 @@
    "img": "img/ergo.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1629,33 +1605,9 @@
    "srcn": "blog.jetbrains.com",
    "imgc": "JetBrains",
    "img": "img/jb.jpg",
-   "code": "202",
-   "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
-   "ok": 1
-  },
-  {
-   "id": "taeyeon",
-   "n": "TAEYEON: ألبوم Unspecial",
-   "cat": "music",
-   "sec": "music",
-   "catn": "أغاني أجنبية",
-   "sub": "ألبوم كامل الرابع",
-   "blurb": "أصدرت تايون من Girls' Generation ألبومها الرابع Unspecial في 30 نوفمبر مع فيديو للأغنية الرئيسية.",
-   "url": "https://taeyeon.lnk.to/unspecial",
-   "btn": "استمع على منصتك المفضلة",
-   "kind": "رابط رسمي للفنانة",
-   "price": "بث على المنصات",
-   "free": false,
-   "date": "30 نوفمبر 2026",
-   "iso": "2026-11-30",
-   "src": "https://taeyeon.girls-generation.jp/news/unspecial-release/",
-   "srcn": "taeyeon.girls-generation.jp",
-   "imgc": "صورة رمزية من قناص الجديد، ولا توجد صورة رسمية مناسبة. المراجعة القادمة: 19 ديسمبر 2026.",
-   "img": "img/tile_music.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1679,7 +1631,7 @@
    "img": "img/aroti.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1703,7 +1655,7 @@
    "img": "img/tile_cars.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1727,7 +1679,7 @@
    "img": "img/tile_medical.png",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1751,7 +1703,7 @@
    "img": "img/onjeddah.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   },
   {
@@ -1775,7 +1727,7 @@
    "img": "img/habba.jpg",
    "code": "200",
    "code_now": null,
-   "checked": "2026-12-18 08:58 القاهرة",
+   "checked": "2026-12-19 09:18 القاهرة",
    "ok": 1
   }
  ]
